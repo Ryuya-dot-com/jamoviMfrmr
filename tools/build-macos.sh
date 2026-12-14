@@ -29,6 +29,7 @@ lib="$stage/build/R4.5.0-arm64-macos"
 mkdir -p "$lib" "$work/headers"
 cp -R "$cpp11" "$work/headers/"
 cp -R "$root/DESCRIPTION" "$root/LICENSE" "$root/NAMESPACE" "$root/R" "$root/inst" "$root/jamovi" "$root/data" "$stage/"
+cp "$root/LICENSE.md" "$stage/inst/"
 export R_LIBS_SITE="$app/Resources/modules/base/R" R_LIBS_USER="$work/headers"
 unset R_LIBS
 # Resolve R symbols in the host. Linking against /Library/Frameworks/R.framework

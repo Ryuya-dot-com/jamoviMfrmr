@@ -2,12 +2,12 @@ Package: jamoviMfrmr
 Type: Package
 Title: Many-Facet Measurement and Generalizability in jamovi
 Version: 0.1.0
-Authors@R: person("Ryuya", "Komuro", role = c("aut", "cre"), email = "ryuya.komuro.c4@tohoku.ac.jp")
+Authors@R: person("Ryuya", "Komuro", role = c("aut", "cre", "cph"), email = "ryuya.komuro.c4@tohoku.ac.jp")
 Description: Inspect long and criterion-wide scoring sheets, estimate person
     measures and rater severity, diagnose rating patterns, and compare
     scoring plans for fixed rubric composites. Ports the analyses from
     jaspMfrmr 0.2.0 to jamovi.
-License: GPL (>= 2)
+License: MIT + file LICENSE
 URL: https://github.com/Ryuya-dot-com/jamoviMfrmr
 Encoding: UTF-8
 Imports: jmvcore (>= 2.7.35), R6, ggplot2 (>= 3.5.2), htmltools, rlang,
