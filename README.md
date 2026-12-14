@@ -6,7 +6,7 @@
 
 ## 導入と最初の分析
 
-0.1.0 は Apple Silicon Mac 用の試用版です。jamovi 2.7.41 で確認しています。モジュールに推定用のパッケージを同梱しているため、通常の R 環境にパッケージを追加する必要はありません。
+[試用版 0.1.0](https://github.com/Ryuya-dot-com/jamoviMfrmr/releases/tag/v0.1.0) は jamovi 2.7.41 で確認しています。お使いの環境に合わせて、[Windows x64 用](https://github.com/Ryuya-dot-com/jamoviMfrmr/releases/download/v0.1.0/jamoviMfrmr_0.1.0-Windows-x64.jmo) または [Apple Silicon Mac 用](https://github.com/Ryuya-dot-com/jamoviMfrmr/releases/download/v0.1.0/jamoviMfrmr_0.1.0-macOS-arm64.jmo) の `.jmo` ファイルをダウンロードしてください。推定用のパッケージは同梱しているため、通常の R 環境にパッケージを追加する必要はありません。
 
 1. jamovi の「分析」タブ右端で「＋ モジュール」→「モジュール管理」→「外部モジュール」を開きます。
 2. 中央の大きな上向き矢印を押して、このモジュールの `.jmo` ファイルを選びます。
@@ -59,15 +59,31 @@
 
 ## 開発と検証
 
-[Apple Silicon Mac 用のビルド手順](tools/build-macos.sh) では、jamovi 2.7.41 に同梱された R 4.5.0 を使い、一時ディレクトリで依存パッケージをビルドします。開発時は Xcode Command Line Tools、Node.js、[jamovi 公式コンパイラ](https://github.com/jamovi/jamovi-compiler/tree/0f554f58fd32bb5fd817306ba139d0f6edd9e697)、Rscript から参照できる cpp11 0.5.4 以上が必要です。コンパイラを jmc という名前で実行できないときは、環境変数 `JMC` にコンパイラの `index.js` の絶対パスを指定します。
+両 OS で jamovi 2.7.41、同梱の R 4.5.0、Node.js、[jamovi 公式コンパイラ](https://github.com/jamovi/jamovi-compiler/tree/0f554f58fd32bb5fd817306ba139d0f6edd9e697) を使います。コンパイラのディレクトリで `npm ci` を実行しておきます。
 
-[推定用パッケージの固定ソース](https://ryuya-dot-com.r-universe.dev/src/contrib/sha256-2dc3b49d7c0ad117e0a933e6d0e2a27253059378d344bd89011a5bcb71d88e04) と [lpSolve 5.6.23 のソース](https://cran.r-project.org/src/contrib/lpSolve_5.6.23.tar.gz) を用意し、リポジトリの先頭で次のように実行します。
+ビルドには [mfrmr 0.4.3 の固定ソース](https://ryuya-dot-com.r-universe.dev/src/contrib/sha256-2dc3b49d7c0ad117e0a933e6d0e2a27253059378d344bd89011a5bcb71d88e04) と [lpSolve 5.6.23 のソース](https://cran.r-project.org/src/contrib/lpSolve_5.6.23.tar.gz) を使います。以下はリポジトリの先頭で実行します。
+
+### Windows x64
+
+[Windows 用スクリプト](tools/build-windows.py) には Python 3、Rtools45、開発用の R 4.5.1 の `include` と cpp11 0.5.5 が必要です。`--jamovi` に `bin`、`Frameworks`、`Resources` のあるフォルダーを指定します。パスは手元の配置に合わせてください。
+
+```powershell
+python tools/build-windows.py mfrmr_0.4.3.tar.gz lpSolve_5.6.23.tar.gz jamoviMfrmr_0.1.0-Windows-x64.jmo `
+  --jamovi 'C:\jamovi' --jmc 'C:\jamovi-compiler\index.js' `
+  --include 'C:\Program Files\R\R-4.5.1\include' --cpp11 "$env:LOCALAPPDATA\R\win-library\4.5\cpp11"
+```
+
+Windows では標準の `-O2` で R の回帰テストに通っても、jamovi の分析エンジンがスタック容量を超えて終了する例があります。スクリプトは一時ディレクトリで C++ に `-Os` を指定します。作成後は jamovi で同梱の3例を開き、設定を変えて再計算も確認してください。
+
+### Apple Silicon Mac
+
+[Mac 用スクリプト](tools/build-macos.sh) には Xcode Command Line Tools と Rscript から参照できる cpp11 0.5.4 以上が必要です。コンパイラを jmc という名前で実行できないときは、環境変数 `JMC` にコンパイラの `index.js` の絶対パスを指定します。
 
 ```sh
 tools/build-macos.sh mfrmr_0.4.3.tar.gz lpSolve_5.6.23.tar.gz jamoviMfrmr.jmo
 ```
 
-スクリプトは2つのソースの SHA-256 と動的リンク先を確認し、生成したモジュールを展開して[回帰テスト](tests/regression.R)を実行します。画面・分析定義の変更は `jamovi/` 以下の YAML と翻訳原稿に行います。`R/*.h.R`、`R/00jmv.R`、`inst/i18n/ja.json` はコンパイラが生成します。
+両スクリプトは2つのソースの SHA-256 と動的リンク先を確認し、生成したモジュールを展開して[回帰テスト](tests/regression.R)を実行します。画面・分析定義の変更は `jamovi/` 以下の YAML と翻訳原稿に行います。`R/*.h.R`、`R/00jmv.R`、`inst/i18n/ja.json` はコンパイラが生成します。
 
 ## ライセンス
 
