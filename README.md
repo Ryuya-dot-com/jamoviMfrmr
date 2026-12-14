@@ -54,4 +54,4 @@ Open a CSV and choose **Analyses → MFRM**. [Assign columns](docs/ratings.md#as
 
 ## License
 
-The current jamoviMfrmr source is available under the [MIT License](LICENSE.md). Dependencies retain their own licenses. The [0.1.0 release](https://github.com/Ryuya-dot-com/jamoviMfrmr/releases/tag/v0.1.0) retains its [original license terms](https://github.com/Ryuya-dot-com/jamoviMfrmr/blob/v0.1.0/DESCRIPTION).
+The current jamoviMfrmr source is available under the [MIT License](LICENSE). Dependencies retain their own licenses. The [0.1.0 release](https://github.com/Ryuya-dot-com/jamoviMfrmr/releases/tag/v0.1.0) retains its [original license terms](https://github.com/Ryuya-dot-com/jamoviMfrmr/blob/v0.1.0/DESCRIPTION).

@@ -39,7 +39,6 @@ def build(args, work):
         shutil.copyfile(SOURCE / name, stage / name)
     for name in ('R', 'inst', 'jamovi', 'data'):
         shutil.copytree(SOURCE / name, stage / name)
-    shutil.copyfile(SOURCE / 'LICENSE.md', stage / 'inst' / 'LICENSE.md')
 
     # The Windows application omits R's include directory. Supply just
     # the development headers, keeping jamovi's own R.dll and R packages.

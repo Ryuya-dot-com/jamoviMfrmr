@@ -4,7 +4,6 @@
 ^temp$
 ^.*[.]jmo$
 ^jamovi$
-^LICENSE[.]md$
 ^tools$
 ^README.*$
 ^NOTICE.*$
