@@ -1,0 +1,22 @@
+---
+name: ratingScale
+title: Many-Facet Rasch Models
+jrs: '1.1'
+refs:
+  - mfrmr
+items:
+  - name: report
+    type: Group
+    title: ''
+    items: []
+  - name: measure
+    type: Output
+    title: Save person measure (EAP or JML)
+    varTitle: PersonMeasure
+    measureType: continuous
+  - name: fair
+    type: Output
+    title: Save Fair(M)
+    varTitle: FairM
+    measureType: continuous
+...

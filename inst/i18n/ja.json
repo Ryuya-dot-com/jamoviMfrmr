@@ -1,0 +1,1942 @@
+{
+    "domain": "messages",
+    "locale_data": {
+        "messages": {
+            "": {
+                "domain": "messages",
+                "plural_forms": "nplurals=1; plural=0;",
+                "lang": "ja"
+            },
+            "Each score row needs a criterion ID to construct the fixed composite.": [
+                "固定観点の合成得点を作るには、各評定行に観点 ID が必要です。"
+            ],
+            "The scoring sheet contains no criterion scores.": [
+                "採点票に観点別評点がありません。"
+            ],
+            "Fill in the essay or recording ID on every long-format row. You can leave the ID unassigned if person, rater and task identify each scoring occasion.": [
+                "ロング形式では各行の答案・録音 ID を入力してください。受験者・評価者・課題で採点機会を識別できる場合は、答案・録音 ID の割当を解除できます。"
+            ],
+            "A scoring occasion contains repeated rows for a criterion. Assign a distinct essay or recording ID to each response, or provide separate wide-format rows.": [
+                "同じ採点機会の同一観点に複数行あります。機会を区別する答案・録音 ID を指定するか、ワイド形式で機会ごとに行を分けてください。"
+            ],
+            "Enter Criterion,Weight and each criterion with its weight. Separate rows with semicolons.": [
+                "Criterion,Weight に続けて観点名と重みを入力し、行をセミコロンで区切ってください。"
+            ],
+            "Supply each fixed criterion once under the Criterion and Weight headers.": [
+                "見出しを Criterion と Weight にし、各固定観点を1回ずつ入力してください。"
+            ],
+            "Weights for the selected fixed criteria must be finite and positive.": [
+                "固定観点の重みは、有限の正の数にしてください。"
+            ],
+            "Assign person, rater, task and fixed criterion scores.": [
+                "受験者、評価者、課題、固定観点の評点を割り当ててください。"
+            ],
+            "Fixed criterion composite": [
+                "固定観点の合成得点"
+            ],
+            "Criterion": [
+                "観点"
+            ],
+            "Score weight": [
+                "得点の重み"
+            ],
+            "G- and D-study unavailable: %s": [
+                "G-Study と D-Study を実行できません。%s"
+            ],
+            "G-study variance components": [
+                "G-Study の分散成分"
+            ],
+            "Component": [
+                "分散成分"
+            ],
+            "Raw variance": [
+                "分散の生推定値"
+            ],
+            "Variance used": [
+                "予測に使う分散"
+            ],
+            "Variance (%%)": [
+                "分散の割合（%%）"
+            ],
+            "Henderson Method 1. Composite components include cross-criterion covariance; negative variance estimates are set to zero for projection.": [
+                "Henderson の第1法を使用。合成得点の分散成分には観点間の共分散を含めます。負の分散推定値は計画の予測時に 0 とします。"
+            ],
+            "Observed assignment": [
+                "実際の採点割当"
+            ],
+            "G (relative)": [
+                "G（相対評価）"
+            ],
+            "Phi (absolute)": [
+                "Φ（絶対評価）"
+            ],
+            "Relative SEM": [
+                "相対 SEM"
+            ],
+            "Absolute SEM": [
+                "絶対 SEM"
+            ],
+            "G status": [
+                "G の推定状態"
+            ],
+            "Phi status": [
+                "Φ の推定状態"
+            ],
+            "D-study scoring plans": [
+                "D-Study の採点計画"
+            ],
+            "Plan": [
+                "計画"
+            ],
+            "Raters per task": [
+                "課題あたり評価者数"
+            ],
+            "Total raters": [
+                "評価者総数"
+            ],
+            "Tasks": [
+                "課題数"
+            ],
+            "Readings/person": [
+                "1人あたりの採点回数"
+            ],
+            "Criterion ratings/person": [
+                "1人あたりの観点別評定数"
+            ],
+            "Each task has its own rater pool. Rater counts are per task.": [
+                "課題ごとに評価者が異なります。評価者数は各課題の人数です。"
+            ],
+            "The same rater pool is crossed with tasks.": [
+                "全課題を同じ評価者が担当する交差計画です。"
+            ],
+            "One reading rates all fixed criteria. G concerns relative standing and Phi concerns absolute scores. Changing the number of tasks changes the amount of task sampling.": [
+                "1回の採点で全固定観点を評定します。G は順位づけ、Φ は絶対評価に対応します。課題数を変えると、各受験者が取り組む課題の範囲も変わります。"
+            ],
+            "Projected coefficients by scoring plan": [
+                "採点計画別の予測係数"
+            ],
+            "Plan %1$s\nRaters/task: %2$d, tasks: %3$d": [
+                "計画 %1$s\n各課題 %2$d 人、%3$d 課題"
+            ],
+            "Plan %1$s\nTotal raters: %2$d, tasks: %3$d": [
+                "計画 %1$s\n評価者総数 %2$d 人、%3$d 課題"
+            ],
+            "Projected coefficient": [
+                "予測係数"
+            ],
+            "Warning: G-study estimates and D-study projections are unavailable": [
+                "警告：G-Study の分散成分と D-Study の予測係数を算出できません"
+            ],
+            "No rater scored the same person on more than one task among the complete scoring occasions.": [
+                "欠測を除いた採点では、同じ受験者を複数の課題にわたって採点した評価者がいません。"
+            ],
+            "Select 'Show scoring sheet and rater overlap' to inspect the assignments.": [
+                "「採点票と評価者間の重なりを表示」で、どの受験者・答案を誰が採点したかを確認してください。"
+            ],
+            "Tasks per person": [
+                "受験者あたりの課題数"
+            ],
+            "Composite variance components": [
+                "合成得点の分散成分"
+            ],
+            "Enter the plan with these headers (%s). Use commas between columns and semicolons between rows. Weight is optional.": [
+                "計画の見出しは %s です。列はカンマ、行はセミコロンで区切ります。Weight 列は任意です。"
+            ],
+            "Use a header and one row per combination. Keep the same number of columns in every row.": [
+                "見出しに続けて各組合せを1行ずつ入力し、列数をそろえてください。"
+            ],
+            "Person": [
+                "受験者"
+            ],
+            "Ratings": [
+                "評定数"
+            ],
+            "Observed mean": [
+                "観測平均"
+            ],
+            "Fair(M)": [
+                "Fair(M)"
+            ],
+            "Common-plan scores unavailable: %s": [
+                "共通計画の期待評点を算出できません。理由：%s"
+            ],
+            "Common-plan mean": [
+                "共通計画の期待評点"
+            ],
+            "Lower bound": [
+                "下限"
+            ],
+            "Upper bound": [
+                "上限"
+            ],
+            "Conditional 95%% interval for the common-plan mean": [
+                "共通計画の期待評点の条件付き95%%区間"
+            ],
+            "95%% Wald interval for A minus B (logits)": [
+                "A − B の95%% Wald区間（ロジット）"
+            ],
+            "Interval status": [
+                "区間の推定状態"
+            ],
+            "The common-plan mean uses each person's EAP. The 95%% bounds transform a conditional normal posterior interval, holding calibration and plan weights fixed. They describe the expected rating on the original scale.": [
+                "共通計画の期待評点は各受験者の EAP を使います。95%%区間は、較正値と計画の重みを固定し、正規近似による能力の条件付き事後区間を元の評点尺度上の期待評点に換算したものです。"
+            ],
+            "Normalized weight": [
+                "合計1に換算した重み"
+            ],
+            "Common rating plan": [
+                "共通採点計画"
+            ],
+            "Person fair averages": [
+                "受験者別の調整後評点"
+            ],
+            "Fair(M) is the model-expected rating at the mean facet locations on the original rating scale.": [
+                "Fair(M) は各ファセットを平均位置に置いた場合のモデル上の期待評点で、元の評点単位で示します。"
+            ],
+            "Assign the rater column to Rater ID to compare raters or panels.": [
+                "評価者や採点班を比較するには、評価者の列を評価者 ID に割り当ててください。"
+            ],
+            "Select at least one rater on each side.": [
+                "左右に少なくとも1人ずつ評価者を選んでください。"
+            ],
+            "Each rater can appear only once and on only one side.": [
+                "同じ評価者は、いずれか一方の採点班に1回だけ指定できます。"
+            ],
+            "No calibrated rating for: %s.": [
+                "次の評価者には較正に使用した評定がありません：%s"
+            ],
+            "Rater severity contrast (A minus B)": [
+                "評価者の厳しさの差（A − B）"
+            ],
+            "Comparison status": [
+                "比較の状態"
+            ],
+            "Panel A": [
+                "採点班 A"
+            ],
+            "Panel B": [
+                "採点班 B"
+            ],
+            "A minus B (logits)": [
+                "A − B（ロジット）"
+            ],
+            "Model SE": [
+                "モデル標準誤差"
+            ],
+            "Shared persons": [
+                "共有受験者数"
+            ],
+            "Shared essays or recordings": [
+                "共通して採点した答案・録音数"
+            ],
+            "Inference status": [
+                "推論状態"
+            ],
+            "Weight per rater: +1/%1$d in A and -1/%2$d in B. A positive difference means A is more severe. The 95%% Wald interval uses the joint model covariance.": [
+                "評価者1人の重みは A が +1/%1$d、B が −1/%2$d です。正の差は A の方が厳しい向きです。95%% Wald 区間はモデルで同時推定した共分散を使います。"
+            ],
+            "MML uses the common person population model and observed assignments. If the panels scored different essays or recordings, other facets or persons can still link them. Missing essay or recording IDs in either panel leave the shared count unknown.": [
+                "周辺最尤法は共通の受験者母集団を仮定し、観測された割当を使います。両班が別の答案・録音を採点した場合も、他のファセットや受験者を介して間接的につながることがあります。どちらかの班で答案・録音 ID が欠けると、共通して採点した件数は不明です。"
+            ],
+            "Assign a different data column to each role.": [
+                "各役割に異なる列を割り当ててください。"
+            ],
+            "Ratings must be integer scores.": [
+                "評点は整数で入力してください。"
+            ],
+            "Scores must be finite numbers.": [
+                "評点は有限の数値で入力してください。"
+            ],
+            "%1$s Check column '%2$s', input row %3$d.": [
+                "%1$s 「%2$s」列の入力行 %3$d を確認してください。"
+            ],
+            "Used": [
+                "採用"
+            ],
+            "Missing model ID": [
+                "モデル用 ID が欠測"
+            ],
+            "Missing rating": [
+                "評点が欠測"
+            ],
+            "Missing model ID and rating": [
+                "モデル用 ID と評点が欠測"
+            ],
+            "within": [
+                "所属課題"
+            ],
+            "Used (repeated cell)": [
+                "採用（重複セル）"
+            ],
+            "Input row": [
+                "入力行"
+            ],
+            "Use": [
+                "採用状態"
+            ],
+            "Scoring sheet": [
+                "採点票"
+            ],
+            "Input rows": [
+                "入力行数"
+            ],
+            "Rating cells": [
+                "評定セル数"
+            ],
+            "Omitted": [
+                "除外"
+            ],
+            "Missing rating only": [
+                "評点のみ欠測"
+            ],
+            "Missing model ID only": [
+                "モデル用 ID のみ欠測"
+            ],
+            "Both missing": [
+                "両方が欠測"
+            ],
+            "Persons": [
+                "受験者数"
+            ],
+            "Essays or recordings": [
+                "答案・録音数"
+            ],
+            "Raters": [
+                "評価者"
+            ],
+            "Each distinct essay or recording counts once per person, even when several raters score it. A missing ID makes the total unknown. The rating can still be used.": [
+                "同じ受験者の同じ作品は1件です。作品IDが欠けると総数は不明でも評定は使えます。"
+            ],
+            "Rating rows (first 12)": [
+                "評定行（先頭12行）"
+            ],
+            "Rater overlap": [
+                "評価者間の重なり"
+            ],
+            "Rater A": [
+                "評価者 A"
+            ],
+            "Rater B": [
+                "評価者 B"
+            ],
+            "A shared essay or recording has the same person ID and essay or recording ID for both raters. Zero means the raters scored different work. A missing ID on either side makes the count unknown.": [
+                "受験者 ID と答案・録音 ID の両方が一致したものを1件と数えます。0件は同じ答案・録音を採点していないことを示します。どちらかの評価者で答案・録音 ID が欠けると件数は不明です。"
+            ],
+            "Essays or recordings scored by multiple raters": [
+                "複数の評価者が採点した答案・録音"
+            ],
+            "Essay or recording ID": [
+                "答案・録音 ID"
+            ],
+            "Number of raters": [
+                "評価者数"
+            ],
+            "Repeated entries for the same essay or recording and the same facet levels are retained. Input row numbers follow the active data order.": [
+                "同じ答案・録音、同じファセット水準の重複入力も保持します。入力行番号は分析対象のデータの並び順です。"
+            ],
+            "Connected subsets across all model facets: %d.": [
+                "全モデルファセットでの連結成分数：%d"
+            ],
+            "Connected subsets using shared persons and raters only: %d.": [
+                "共有受験者と評価者のみでの連結成分数：%d"
+            ],
+            "Residual PCA: first contrast": [
+                "残差の主成分分析（第1主成分）"
+            ],
+            "Unavailable": [
+                "算出不可"
+            ],
+            "Joint rating contexts": [
+                "採点条件の組合せ別"
+            ],
+            "Available": [
+                "算出済み"
+            ],
+            "Residual loadings: %s": [
+                "残差の主成分負荷量（%s）"
+            ],
+            "Columns": [
+                "列の構成"
+            ],
+            "First eigenvalue": [
+                "第1固有値"
+            ],
+            "Min. shared persons": [
+                "最小共有受験者数"
+            ],
+            "Max. shared persons": [
+                "最大共有受験者数"
+            ],
+            "Status": [
+                "状態"
+            ],
+            "Rows are persons. Standardized residuals are averaged within each person and level or joint context. Correlations use pairwise shared persons. Loadings are exploratory and their signs can be reversed.": [
+                "各行は受験者です。標準化残差を受験者と水準（または条件の組合せ）ごとに平均し、各列対の共有受験者から相関を求めます。負荷量は探索的な指標で、符号は全体で反転できます。"
+            ],
+            "Assign a person ID and the criterion score columns.": [
+                "受験者 ID と観点別の評点列を割り当ててください。"
+            ],
+            "Assign a person ID, a rater or other facet, and a rating.": [
+                "受験者 ID、評価者または他のファセット、評点を割り当ててください。"
+            ],
+            "Yes": [
+                "はい"
+            ],
+            "No": [
+                "いいえ"
+            ],
+            "Ready": [
+                "推論可"
+            ],
+            "Review required": [
+                "要確認"
+            ],
+            "Model summary": [
+                "モデルの概要"
+            ],
+            "Minimum category": [
+                "最低カテゴリー"
+            ],
+            "Maximum category": [
+                "最高カテゴリー"
+            ],
+            "Connected subsets": [
+                "連結成分数"
+            ],
+            "All minimum": [
+                "すべて最低点の人数"
+            ],
+            "All maximum": [
+                "すべて最高点の人数"
+            ],
+            "Converged": [
+                "収束"
+            ],
+            "Inference": [
+                "推論"
+            ],
+            "Measures and plots withheld: %s.": [
+                "測度と図の表示を保留しました。理由：%s"
+            ],
+            "Person measures": [
+                "受験者の測度"
+            ],
+            "EAP (logits)": [
+                "EAP（ロジット）"
+            ],
+            "Posterior SD": [
+                "事後標準偏差"
+            ],
+            "Facet measures": [
+                "ファセットの測度"
+            ],
+            "Facet": [
+                "ファセット"
+            ],
+            "Level": [
+                "水準"
+            ],
+            "Measure (logits)": [
+                "測度（ロジット）"
+            ],
+            "Common category thresholds": [
+                "共通カテゴリー閾値"
+            ],
+            "From": [
+                "移行前"
+            ],
+            "To": [
+                "移行後"
+            ],
+            "Threshold (logits)": [
+                "閾値（ロジット）"
+            ],
+            "Wright map": [
+                "ライトマップ"
+            ],
+            "Category probability curves": [
+                "カテゴリー確率曲線"
+            ],
+            "Zero total variance": [
+                "全分散が 0 のため未定義"
+            ],
+            "Nonfinite variance": [
+                "有限な分散を算出できないため未定義"
+            ],
+            "Negative universe variance": [
+                "全域得点の分散が負のため未定義"
+            ],
+            "Negative projected error variance": [
+                "予測した誤差分散が負のため未定義"
+            ],
+            "The G-Study variance components are not identifiable from these assignments. Add shared ratings or revise the facet/nesting design.": [
+                "この割当では G-Study の分散成分を識別できません。共有する評定を増やすか、ファセットや入れ子の指定を見直してください。"
+            ],
+            "Pairwise residual correlations do not form a positive semidefinite matrix. Review missingness and shared-person coverage; the matrix is not automatically smoothed.": [
+                "対ごとに求めた残差の相関行列が半正定値でないため、図を保留しました。欠測と各対の共有受験者数を確認してください。相関行列は自動補正していません。"
+            ],
+            "Residual correlations are unavailable for one or more columns or pairs. Check shared-person counts and residual variation; missing correlations are not replaced with zero.": [
+                "一部の列または列の対で残差相関を求められません。共有受験者数と残差のばらつきを確認してください。欠測の相関を 0 には置換していません。"
+            ],
+            "Enter positive whole numbers for the ranges and increments.": [
+                "範囲と刻みには1以上の整数を入力してください。"
+            ],
+            "The start of each range must be at or below its end.": [
+                "開始値は終了値以下にしてください。"
+            ],
+            "More than 10,000 plans were requested. Narrow a range or increase its increment.": [
+                "計画の組合せが10,000通りを超えています。範囲を狭めるか、刻みを大きくしてください。"
+            ],
+            "Check the D-study projections": [
+                "D-Study の予測設定を確認してください"
+            ],
+            "D-study projections": [
+                "D-Study の予測結果"
+            ],
+            "Estimate available": [
+                "推定値あり"
+            ],
+            "Inference withheld": [
+                "推定を保留"
+            ],
+            "A difference across disconnected groups cannot be estimated": [
+                "非連結の集団間の差を推定できないため保留"
+            ],
+            "Fixed by design": [
+                "計画により固定"
+            ],
+            "The covariance could not be estimated": [
+                "共分散を算出できないため保留"
+            ],
+            "The variance is nonpositive or unavailable": [
+                "分散が正でないか算出できないため保留"
+            ],
+            "Conditional posterior interval (normal approximation)": [
+                "条件付き事後区間（正規近似）"
+            ],
+            "Not calculated": [
+                "未計算"
+            ],
+            "Some pairs could be evaluated": [
+                "一部の評価者対で算出可能"
+            ],
+            "No pairs had usable model probabilities": [
+                "確率を算出できる評価者対がありません"
+            ],
+            "The numerical solver failed": [
+                "数値推定でエラーが発生"
+            ],
+            "Estimates changed with numerical integration accuracy": [
+                "数値積分の精度により推定値が変化"
+            ],
+            "Check repeated ratings of the same unit": [
+                "同じ採点単位への重複評定を要確認"
+            ],
+            "An anchor level was absent from the data": [
+                "指定したアンカー水準がデータにありません"
+            ],
+            "Inference is unverified for unequal observation weights": [
+                "評定の重みが1以外のときの推論は未検証"
+            ],
+            "The comparison depends on the common person population assumption": [
+                "比較が受験者の共通母集団の仮定に依存"
+            ],
+            "The assignments do not identify all conditional locations": [
+                "割当からすべての条件付き位置を識別できません"
+            ],
+            "The optimizer did not converge": [
+                "最適化が収束していません"
+            ],
+            "The rating design contains disconnected groups": [
+                "採点割当が複数の非連結の集団に分かれています"
+            ],
+            "Check that ratings are numeric rubric scores": [
+                "評点が採点規準の数値であるかを確認"
+            ],
+            "The model does not identify all population and facet locations": [
+                "母集団とファセットの位置をすべて識別できません"
+            ],
+            "The information matrix cannot support standard errors": [
+                "情報行列から標準誤差を求められません"
+            ],
+            "The scale is weakly identified": [
+                "尺度の識別が弱い状態です"
+            ],
+            "Calibration returned a nonfinite value": [
+                "較正結果に有限でない値があります"
+            ],
+            "The likelihood reaches its optimum at a boundary": [
+                "尤度の最適解が境界にあります"
+            ],
+            "Some model parameters are unidentified": [
+                "一部のパラメータを識別できません"
+            ],
+            "The likelihood boundary could not be checked": [
+                "尤度の境界を確認できません"
+            ],
+            "Unobserved categories prevent estimation of all thresholds": [
+                "未観測のカテゴリーがあり、すべての閾値を推定できません"
+            ],
+            "The population estimate requires a boundary check": [
+                "母集団推定値の境界を要確認"
+            ],
+            "The engine could not verify this result": [
+                "この結果の推定条件を確認できません"
+            ],
+            "mfrmr %1$s. Model: %2$s with common thresholds. Calibration: %3$s. Person scores: %4$s.": [
+                "mfrmr %1$s。モデル：%2$s（共通閾値）。較正：%3$s。受験者の得点：%4$s。"
+            ],
+            "Separation and reliability": [
+                "分離指数と信頼性"
+            ],
+            "Levels": [
+                "水準数"
+            ],
+            "Model separation": [
+                "モデル分離指数"
+            ],
+            "Model reliability": [
+                "モデル信頼性"
+            ],
+            "Real separation": [
+                "適合度補正後の分離指数"
+            ],
+            "Real reliability": [
+                "適合度補正後の信頼性"
+            ],
+            "Person separation uses the variance of EAP scores and mean squared posterior SD. Facet separation uses the spread of measures after subtracting mean squared SE. Real indices use fit-inflated SEs.": [
+                "受験者の分離指数は EAP の分散と事後分散の平均から、ファセットの分離指数は測度の分散から標準誤差の二乗平均を引いて算出します。適合度補正後の指標は不適合に応じて拡大した標準誤差を使います。"
+            ],
+            "Posterior infit MnSq": [
+                "事後 Infit 平均平方"
+            ],
+            "Posterior outfit MnSq": [
+                "事後 Outfit 平均平方"
+            ],
+            "Plug-in infit MnSq": [
+                "代入法 Infit 平均平方"
+            ],
+            "Plug-in outfit MnSq": [
+                "代入法 Outfit 平均平方"
+            ],
+            "Expected rating": [
+                "期待評点"
+            ],
+            "Standardized residual": [
+                "標準化残差"
+            ],
+            "Ratings with an absolute Pearson residual of at least 2: %d. Listed in descending order of absolute residual.": [
+                "Pearson 残差の絶対値が 2 以上の評定は %d 件です。絶対値が大きい順に表示します。"
+            ],
+            "Assign a Rater ID to compare ratings.": [
+                "評価者間の一致を確認するには評価者 ID を指定してください。"
+            ],
+            "Assign an essay or recording ID to match ratings of the same work.": [
+                "同じ答案・録音に付けた評点を対応付けるため、答案・録音 ID を指定してください。"
+            ],
+            "Observed proportion": [
+                "観測一致率"
+            ],
+            "Model-expected proportion": [
+                "モデル期待一致率"
+            ],
+            "Paired units": [
+                "比較できた採点単位数"
+            ],
+            "Observed pairs": [
+                "観測評定対数"
+            ],
+            "Usable pairs": [
+                "算出に使った評定対数"
+            ],
+            "Ratings are paired within %s. Both proportions use the same usable rater pairs. The expectation assumes independent ratings conditional on the fitted person measure.": [
+                "%s がすべて同じ評定を対応づけました。両方の一致率は同じ評定対で算出します。期待値は受験者の推定測度を条件として評定の独立を仮定します。"
+            ],
+            "No rating units were evaluated by 2 or more raters.": [
+                "2人以上の評価者が採点した単位がありません。"
+            ],
+            "Repeated ratings for the same unit and rater are ambiguous. Include occasion in `unit`/`context_facets` or resolve duplicates explicitly.": [
+                "同じ採点単位と評価者の組合せに複数の評定があります。採点機会を区別するか、重複を確認してください。"
+            ],
+            "Mean person EAP (logits)": [
+                "平均受験者 EAP（ロジット）"
+            ],
+            "Category": [
+                "カテゴリー"
+            ],
+            "Each mean weights the person measure once per retained rating in the category. A zero count marks an unused rubric category.": [
+                "平均はそのカテゴリーの有効評定ごとに受験者測度を1回ずつ数えて算出します。度数 0 は未使用のカテゴリーを示します。"
+            ],
+            "Thresholds out of order: the threshold entering category %s is lower than the preceding threshold.": [
+                "閾値が逆転しています。カテゴリー %s に入る閾値が直前の閾値を下回ります。"
+            ],
+            "Unexpected ratings": [
+                "予想外の評定"
+            ],
+            "Exact agreement between raters": [
+                "評価者間の完全一致率"
+            ],
+            "Use of rating categories": [
+                "評定カテゴリーの使用状況"
+            ],
+            "mfrmr %s. Fixed criterion composite, Henderson Method 1.": [
+                "mfrmr %s。固定した観点の合成得点を Henderson の方法 1 で分析しました。"
+            ],
+            "Step offsets": [
+                "ステップの\n相対位置"
+            ],
+            "Fair average": [
+                "調整後\n平均評点"
+            ],
+            "Logits": [
+                "ロジット"
+            ],
+            "Person ability (N = %s)": [
+                "受験者の能力（N = %s）"
+            ],
+            "Person count (N = %s; bin width %s logits)": [
+                "受験者数（N = %1$s、階級幅 %2$s ロジット）"
+            ],
+            "%1$s to %2$s": [
+                "%1$s → %2$s"
+            ],
+            "Latent Measure Relative to Element Location (Logits)": [
+                "要素の位置を基準とした潜在測度（ロジット）"
+            ],
+            "Category Response Probability": [
+                "カテゴリーの選択確率"
+            ],
+            "Omitted %s rating row(s). First row: %s. Missing IDs: %s, missing scores: %s, missing weights: %s, zero weights: %s.": [
+                "除外した評定は %1$s 件です。最初の除外は元データの %2$s 行目です。ID の欠測 %3$s 件、評点の欠測 %4$s 件、重みの欠測 %5$s 件、重みがゼロ %6$s 件でした。"
+            ],
+            "Trimmed whitespace in rating IDs: %s.": [
+                "次の列の ID から前後の空白を取り除きました（%s）。"
+            ],
+            "Repeated person-facet cells: %s additional rating row(s). Review repeat occasions before inference (or set `repeated_ratings = 'independent'` for independent repeat occasions).": [
+                "同じ受験者・ファセットの組合せに %s 行の追加評定があります。結果の解釈前に、別々の採点機会として扱えるか確認してください。"
+            ],
+            "Repeated person-facet cells: %s additional rating row(s). Unused column(s) in `data` that distinguish these rows: %s. Did you omit a facet in `facets = c(...)`? Otherwise review repeat occasions before inference (or set `repeated_ratings = 'independent'`).": [
+                "同じ受験者・ファセットの組合せに %1$s 行の追加評定があります。未使用の列（%2$s）でこれらの行を区別できます。ファセットの指定と、各行が別々の採点機会かを確認してください。"
+            ],
+            "Disconnected rating design detected (%s disjoint subsets across Person and active facets). Relative locations across subsets are not jointly identified without common links or anchors; inspect check_mfrm_connectivity().": [
+                "受験者とファセットの採点割当が %s 個の集団に分かれています。集団間の相対位置を決めるには、集団をつなぐ共通の評定対象またはアンカーが必要です。採点割当を確認してください。"
+            ],
+            "The Person-by-%s graph has %s components with no shared persons between them. Cross-component comparisons rely on calibration assumptions or anchors.": [
+                "受験者と「%1$s」の対応は、受験者を共有しない %2$s 個の集団に分かれています。集団間の比較は較正の仮定またはアンカーに依存します。"
+            ],
+            "The Person-by-%s graph loses connectivity if an individual linking person is removed: %s.": [
+                "受験者と「%1$s」の対応は、次の受験者のいずれか1人を除くと分断されます（%2$s）。"
+            ],
+            "Additive facet design matrix is rank-deficient across (%s): rank %s < %s free facet parameters (nullity = %s). Check for confounded facets (e.g., nested/panel-mode-cohort collinearity) or supply identifying anchors.": [
+                "ファセット（%1$s）の計画行列の階数は %2$s で、自由パラメータ数 %3$s を下回ります（不足 %4$s）。個別の効果を識別できるよう、割当の交絡やアンカーを確認してください。"
+            ],
+            "No finite structural %s estimate: a likelihood-increasing boundary direction was detected. Inference requires review.": [
+                "尤度が境界に向かって増加し続けるため、%s の構造パラメータに有限の推定値が得られません。推論の条件を確認してください。"
+            ],
+            "Missing intermediate score categories. Preserved rubric codes. Observed score (count): %s.": [
+                "観測されていない中間カテゴリーがあります。ルーブリックの評点コードを維持しました。観測評点（件数）は %s です。"
+            ],
+            "Single ratings next to a gap: %s.": [
+                "未使用カテゴリーに隣接し、1回だけ観測された評点は %s です。"
+            ],
+            "%s at input row %s": [
+                "%1$s（評定データの %2$s 行目）"
+            ],
+            "One or more interior rating categories have zero observed counts within their declared support; step thresholds may be weakly or non-finitely identified without step_constraints or category_support.": [
+                "指定した範囲の中に、一度も使われていない中間カテゴリーがあります。閾値や使用カテゴリーに制約を置かない場合、閾値の推定が不安定になるか、有限の推定値が得られないことがあります。"
+            ],
+            "One or more rating categories within a step ladder have zero observed counts without identifying `step_constraints` or `category_support`; affected step thresholds are withheld and inference requires review.": [
+                "一度も使われていないカテゴリーがあり、閾値を識別するための制約がありません。該当する閾値の推定を保留しました。評定カテゴリーの使用状況を確認してください。"
+            ],
+            "MML estimates, predictions or covariance changed across quadrature orders; increase quad_points and review quadrature_check before inference.": [
+                "数値積分の点数によって MML の推定値、予測値、または共分散が変化しました。推論に使う前に、積分点を増やして結果の安定性を確認してください。"
+            ],
+            "No complete finite rating rows remain after omitting missing values.": [
+                "欠測のある行を除くと、推定に使用できる評定がありません。"
+            ],
+            "Person scores are unavailable": [
+                "受験者の得点を算出できません"
+            ],
+            "Unknown (missing essay or recording ID)": [
+                "不明（答案・録音 ID に欠測あり）"
+            ],
+            "Unknown (no essay or recording ID assigned)": [
+                "不明（答案・録音 ID の指定なし）"
+            ],
+            "Person score details": [
+                "受験者別得点の詳細"
+            ],
+            "Rating rows and rater overlap": [
+                "評定の明細と評価者間の重なり"
+            ],
+            "Facet measures, separation and thresholds": [
+                "ファセットの測度・分離指標・閾値"
+            ],
+            "G-study: observed assignment and variance components": [
+                "G-Study の詳細（実際の採点割当・分散成分）"
+            ],
+            "Negative variance estimates were set to zero for projection. The G-study section lists the original estimates.": [
+                "予測では負の分散推定値を 0 としました。補正前の値は「G-Study の詳細」に示します。"
+            ],
+            "For raters, higher reliability means their severity differences are easier to distinguish.": [
+                "評価者の信頼性が高いほど、評価者間の厳しさの差を識別しやすいことを示します。"
+            ],
+            "Ordinary JML used %1$d of %2$d ratings for calibration. Freely estimated persons with only minimum or only maximum ratings have no finite measure. Ratings of fixed persons contribute to calibration. No extreme-score adjustment was applied.": [
+                "通常 JML で全 %2$d 評定のうち %1$d 評定を較正に使用しました。全評定が最低点または最高点の人の能力値を自由推定すると、有限の解がありません。能力値を固定した人の評定は較正に寄与します。極端得点の補正は行っていません。"
+            ],
+            "Infit and outfit used %d ratings. Ratings with negligible model variance can contribute to calibration but are excluded from these diagnostics.": [
+                "Infit・Outfit の計算には %d 件の評定を使用しました。モデル上の分散が極めて小さい評定は、較正に使われても適合度の計算からは除外されます。"
+            ],
+            "JML measure (logits)": [
+                "JML測度（ロジット）"
+            ],
+            "JML separation uses the sample variance of finite measures corrected for mean squared measurement error. Real indices use fit-inflated standard errors.": [
+                "JMLの分離指数は、有限な測度の標本分散を標準誤差の二乗平均で補正して算出します。適合度補正後の指標では、不適合に応じて拡大した標準誤差を使います。"
+            ],
+            "Mean finite JML measure (logits)": [
+                "有限なJML測度の平均（ロジット）"
+            ],
+            "The common-plan mean uses each person's JML measure. The 95%% bounds transform a normal interval based on the person's model SE, holding calibration and plan weights fixed.": [
+                "共通計画の期待評点は各受験者のJML測度から求めます。95%%区間は、較正値と計画の重みを固定し、測度のモデル標準誤差に基づく正規近似区間を評点に換算したものです。"
+            ],
+            "Ordinary JML uses links in the observed assignments. Informative shared persons have ratings in both panels and either a nonextreme total or a fixed ability. Zero shared essays or recordings means the panels scored different work.": [
+                "通常 JML は観測された割当を使います。両班に評定があり、総得点が極端でないか、能力値を固定している受験者を「較正に寄与する共有受験者」に数えます。共通して採点した答案・録音が0件なら、両班は別の回答を採点しています。"
+            ],
+            "Informative shared persons": [
+                "較正に情報を与える共有受験者"
+            ],
+            "Conditional normal interval for the person measure": [
+                "受験者測度の条件付き正規近似区間"
+            ],
+            "The contrast is invariant but its covariance at the likelihood boundary is unverified": [
+                "対比は不変ですが、尤度の境界での共分散を確認できません"
+            ],
+            "The assignments do not identify this contrast": [
+                "この採点割当では対比を識別できません"
+            ],
+            "This contrast has no finite joint maximum likelihood estimate": [
+                "この対比には有限の同時最尤推定値がありません"
+            ],
+            "The likelihood boundary could not be checked for this contrast": [
+                "この対比の尤度の境界を確認できません"
+            ],
+            "Calibration ratings": [
+                "較正に使用した評定数"
+            ],
+            "Calibration rating mean": [
+                "較正に使用した評定の平均"
+            ],
+            "Rater-by-criterion bias": [
+                "評価者×観点のバイアス"
+            ],
+            "Assign a Rater ID to examine rater-by-criterion bias.": [
+                "評価者×観点のバイアスを調べるには「評価者 ID」を指定してください。"
+            ],
+            "Assign the criterion column to Criterion ID for this table.": [
+                "この表では観点の列を「観点 ID（ロング形式）」に割り当ててください。"
+            ],
+            "No rater and criterion combination has usable ratings.": [
+                "使用できる評定のある評価者と観点の組合せがありません。"
+            ],
+            "Rater": [
+                "評価者"
+            ],
+            "Usable ratings": [
+                "使用した評定数"
+            ],
+            "Observed minus expected (points)": [
+                "観測平均 − 期待平均（評点）"
+            ],
+            "Extra severity (logits)": [
+                "追加的な厳しさ（ロジット）"
+            ],
+            "Conditional SE": [
+                "条件付き標準誤差"
+            ],
+            "t": [
+                "t"
+            ],
+            "df": [
+                "自由度"
+            ],
+            "p": [
+                "p"
+            ],
+            "Unadjusted p": [
+                "補正前 p"
+            ],
+            "Holm-adjusted p": [
+                "Holm補正済み p"
+            ],
+            "Extreme cell total adjusted": [
+                "極端な合計点を補正"
+            ],
+            "Local estimate unavailable": [
+                "局所推定を保留"
+            ],
+            "Cell test unavailable": [
+                "この組の検定を保留"
+            ],
+            "Cell note": [
+                "注記"
+            ],
+            "Each row compares one rater on one criterion with the additive model. A negative observed minus expected difference means a lower rating than expected, in rubric points. Positive extra severity means stricter scoring, in logits.": [
+                "各行は評価者1人・観点1つの組合せです。「観測平均 − 期待平均」が負なら、評点は主効果モデルの予想を下回っています（点）。「追加的な厳しさ」は正が厳しい方向、負が緩い方向です（ロジット）。"
+            ],
+            "Distinct person IDs": [
+                "受験者 ID 数"
+            ],
+            "FACETS Table 13 uses the same sign for Bias = Difficulty and the opposite sign for Bias = Ability. Prob. is the unadjusted p. Holm adjustment covers %d tested combinations. Tests hold person and facet measures fixed.": [
+                "FACETS 表13の Bias Size は Bias = Difficulty で同じ向き、Bias = Ability で逆向きです。Prob. は補正前 p です。検定できた %d 組に Holm 補正を適用しました。各検定では受験者・ファセットの測度を固定しています。"
+            ],
+            "Some person IDs contribute more than one rating to a combination. Check scoring occasions and possible dependence before interpreting the p values.": [
+                "同じ受験者 ID の評定が複数含まれる組があります。p 値を解釈する前に、採点機会と評定間の依存の可能性を確認してください。"
+            ],
+            "A missing ID count means the input rows could not be matched to the local estimate.": [
+                "元の評定と局所推定に使った件数が一致しなかった組では、受験者 ID 数を空欄にしています。"
+            ],
+            "For a cell with only minimum or maximum ratings, the local fit moves its total 0.3 points towards the interior. The observed score difference uses the original ratings.": [
+                "全評定が最低点または最高点の組では、局所推定の際に合計点を尺度の内側へ0.3点補正します。観測平均と期待平均の差には元の評定を使います。"
+            ],
+            "This comparison requires usable ratings from at least two raters and two criteria.": [
+                "この比較には、少なくとも2人の評価者と2つの観点で使用できる評定が必要です。"
+            ],
+            "Rater severity (forest plot)": [
+                "評価者の厳しさ（フォレストプロット）"
+            ],
+            "Severity estimates": [
+                "厳しさの推定値"
+            ],
+            "Rater severity (logits)": [
+                "評価者の厳しさ（ロジット）"
+            ],
+            "Raters %1$d–%2$d of %3$d": [
+                "全%3$d人中%1$d～%2$d人目"
+            ],
+            "The rating design contains disconnected groups. A common severity plot is unavailable.": [
+                "採点割当が非連結のため、全評価者を共通尺度に置いた図は表示できません。"
+            ],
+            "At least two rated rater levels are needed to compare severity.": [
+                "厳しさの比較には、評定を行った評価者が2人以上必要です。"
+            ],
+            "No finite rater severity estimates are available.": [
+                "有限の評価者測度を推定できません。"
+            ],
+            "Points show severity, lines show individual 95%% Wald intervals and n counts ratings. The dashed line marks the scale origin. Use a contrast to compare raters.": [
+                "点は厳しさの推定値、横線は個別の95%% Wald区間、n は評定数、破線は尺度の原点を示します。評価者間の差は対比で検討します。"
+            ],
+            "A label without a point has no finite estimate. A point without a line has no positive finite model SE.": [
+                "点がない評価者は有限の測度が得られていません。横線がない評価者は正の有限なモデル標準誤差が得られていません。"
+            ],
+            "Assign the criterion column to Criterion ID for this model.": [
+                "このモデルでは観点の列を「観点 ID（ロング形式）」に割り当ててください。"
+            ],
+            "Select marginal maximum likelihood (MML) for the criterion-discrimination model.": [
+                "観点別に識別力を推定する場合は周辺最尤法（MML）を選んでください。"
+            ],
+            "mfrmr %1$s. Model: %2$s. Thresholds by %3$s. Calibration: %4$s. Person scores: %5$s.": [
+                "mfrmr %1$s。モデル：%2$s。閾値を分ける観点列：%3$s。較正：%4$s。受験者得点：%5$s。"
+            ],
+            "Discrimination by criterion": [
+                "観点別の識別力"
+            ],
+            "Discrimination": [
+                "識別力"
+            ],
+            "The geometric mean of the criterion discriminations is one. Larger values indicate a steeper change in adjacent-category log odds per logit of ability.": [
+                "観点間の識別力の幾何平均を1としています。値が大きいほど、能力が1ロジット上がったときに隣り合うカテゴリー間の対数オッズが大きく変化します。"
+            ],
+            "Category thresholds by criterion": [
+                "観点別のカテゴリー閾値"
+            ],
+            "Thresholds are offsets from each criterion's location. Each row compares two adjacent categories.": [
+                "閾値は各観点の位置を基準にした相対値です。各行は隣り合う2つのカテゴリーの境界を示します。"
+            ],
+            "%1$s: the threshold entering category %2$s is below the preceding threshold.": [
+                "%1$s：カテゴリー %2$s に入る閾値が直前の閾値より低くなっています。"
+            ],
+            "%1$s: no ratings in declared categories %2$s.": [
+                "%1$s：指定した範囲のカテゴリー %2$s に評定がありません。"
+            ],
+            "No estimated category curves for %s.": [
+                "%s のカテゴリー確率曲線を推定できません。"
+            ],
+            "R script": [
+                "R スクリプト"
+            ],
+            "Run this code with mfrmr 0.4.3. Select the CSV exported from the same scoring sheet, with the same filters applied.": [
+                "mfrmr 0.4.3 で実行してください。jamovi と同じ採点票から同じフィルターを適用して出力した CSV を選びます。"
+            ],
+            "Select a UTF-8 CSV containing the same rows and original column names as the jamovi analysis.": [
+                "jamovi で分析した行と元の列名を含む UTF-8 の CSV を選びます。"
+            ],
+            "Match fixed criteria within each scoring occasion before forming the composite.": [
+                "同じ採点機会の観点を対応づけてから合成得点を作ります。"
+            ],
+            "Use occasions with all fixed criteria and model IDs.": [
+                "すべての固定観点とモデルに使う ID が揃った採点機会を使います。"
+            ],
+            "Estimate the thresholds shared by all criteria.": [
+                "全観点で共通のカテゴリー閾値を推定します。"
+            ],
+            "Estimate separate category thresholds for each criterion.": [
+                "各観点のカテゴリー閾値を推定します。"
+            ],
+            "Estimate thresholds and discrimination for each criterion. The geometric mean discrimination is one.": [
+                "各観点の閾値と識別力を推定します。識別力の幾何平均は1です。"
+            ],
+            "Compare G for relative standing and Phi for absolute scores in plans A and B.": [
+                "計画 A・B で、相対的な順位の G 係数と絶対的な得点の Φ 係数を比べます。"
+            ],
+            "Enter Facet,Level,Anchor followed by one row per anchor. Separate rows with semicolons.": [
+                "Facet,Level,Anchor に続けて固定値を入力し、行をセミコロンで区切ります。例　Facet,Level,Anchor;Person,P01,-1"
+            ],
+            "Select ordinary JML with RSM or PCM to fix a person or script ability.": [
+                "受験者・答案の能力値を固定するには、RSM または PCM と通常 JML を選んでください。"
+            ],
+            "Use a model facet name from this scoring sheet: %s.": [
+                "この採点票のモデルで使用するファセット名を指定してください（%s）。"
+            ],
+            "Every anchor needs a level ID and a finite location in logits.": [
+                "各アンカーに水準の ID と有限の位置（ロジット）を指定してください。"
+            ],
+            "Enter each facet and level only once in the anchor table.": [
+                "同じファセットと水準の組をアンカー表に複数回入力することはできません。"
+            ],
+            "Assign a rater ID and an essay or recording ID to list work scored by both panels.": [
+                "両班が採点した答案・録音を一覧にするには、評価者 ID と答案・録音 ID を指定してください。"
+            ],
+            "No usable rating for: %s.": [
+                "使用できる評定のない評価者：%s。"
+            ],
+            "Essays or recordings scored by both panels": [
+                "班 A・B がともに採点した答案・録音"
+            ],
+            "The number of essays or recordings scored by both panels is %d. Each row identifies one response from one person, scored by at least one rater in each panel. To fix its ability, supply a reference value.": [
+                "両班がともに採点したと確認できた答案・録音は %d 件です。各行が1人の受験者の1件の回答を表し、両班から少なくとも1人ずつが採点しています。能力値を固定するには基準値を指定します。"
+            ],
+            "Some selected ratings are missing an essay or recording ID. The list includes only confirmed matches. The total is unknown.": [
+                "選んだ班の評定に答案・録音 ID の欠測があります。一覧は確認できた分に限られ、総数は不明です。"
+            ],
+            "Fixed reference locations": [
+                "固定した基準値"
+            ],
+            "Fixed location (logits)": [
+                "固定値（ロジット）"
+            ],
+            "These values were supplied from a reference calibration. Model uncertainty is conditional on the supplied values.": [
+                "指定した基準値に固定しています。推定値の標準誤差はこれらの基準値を所与として計算されます。"
+            ],
+            "Fixed": [
+                "固定"
+            ],
+            "Estimated": [
+                "推定"
+            ],
+            "Location source": [
+                "位置の扱い"
+            ],
+            "No retained rating matches this anchor: %s.": [
+                "採用された評定に一致する水準がないアンカー：%s。"
+            ],
+            "Open diamonds mark raters fixed at a reference value. Their locations have no estimated interval: %s.": [
+                "白抜きのひし形は厳しさを固定した評価者です。次の評価者には推定区間がありません：%s。"
+            ],
+            "Uncertainty in this contrast is conditional on the fixed locations. A difference fixed entirely by the anchors has no estimated interval.": [
+                "この対比の不確実性は固定値を所与としています。両側の差がすべてアンカーで決まる場合、推定区間はありません。"
+            ],
+            "Panel contrast after releasing each fixed ability": [
+                "固定した能力値を1件ずつ解除したときの班間差"
+            ],
+            "Supply at least one fixed person or script ability for this comparison.": [
+                "この比較には、受験者または答案の能力値を1件以上固定してください。"
+            ],
+            "None (original calibration)": [
+                "解除なし（元の較正）"
+            ],
+            "Released ID": [
+                "解除した ID"
+            ],
+            "Reference ability (logits)": [
+                "基準能力値（ロジット）"
+            ],
+            "Abilities still fixed": [
+                "固定したままの能力値の数"
+            ],
+            "Change from original (logits)": [
+                "元の対比との差（ロジット）"
+            ],
+            "Refit details": [
+                "再推定の詳細"
+            ],
+            "Each row releases one ability from the original calibration. Its interval conditions on the remaining reference values.": [
+                "各再推定では、元の較正から能力値を1件だけ解除します。各行の区間はその行に残った基準値を所与とします。"
+            ],
+            "Refitting failed": [
+                "再推定に失敗"
+            ],
+            "Task": [
+                "課題"
+            ],
+            "Score": [
+                "評点"
+            ],
+            "Universe / Relative": [
+                "全域得点・相対評価"
+            ],
+            "Facet Main / Absolute": [
+                "ファセット主効果・絶対評価"
+            ],
+            "Variance Role": [
+                "分散の役割"
+            ],
+            "Percentage of Total Variance (%%)": [
+                "全分散に占める割合（%%）"
+            ],
+            "Panel comparison unavailable: %s": [
+                "採点班を比較できません：%s"
+            ],
+            "Observed scores fall outside [`rating_min`, `rating_max`]: %s at input row %s.": [
+                "指定した評定範囲を外れる値 %1$s が採点票の %2$s 行目にあります。"
+            ],
+            "Additionally excluded %d input rows with a missing person, rater or task ID. Their number of scoring occasions is unknown.": [
+                "受験者・評価者・課題のいずれかの ID が欠けた入力 %d 行も除外しました。これらが何回の採点に相当するかは特定できません。"
+            ],
+            "Residual": [
+                "残差"
+            ],
+            "Universe score or relative error": [
+                "全域得点または相対評価の誤差"
+            ],
+            "Additional error for absolute decisions": [
+                "絶対評価で加わる誤差"
+            ],
+            "Loading on first residual contrast": [
+                "第1残差対比の負荷量"
+            ],
+            "Person and StdResidual are reserved facet names for residual PCA.": [
+                "残差の主成分分析では Person と StdResidual が予約されています。その名前のファセット列を改名してください。"
+            ],
+            "No scoring occasion has all model IDs and fixed criterion scores.": [
+                "必要な ID とすべての固定観点の評点がそろった採点機会はありません。"
+            ],
+            "Fair average\n(pooled mix)": [
+                "調整後平均評点\n（全評定の\n観点比率）"
+            ],
+            "Persons with fixed abilities in the histogram: %d. Open diamonds mark their locations.": [
+                "ヒストグラムには能力値を固定した受験者が %d 人含まれます。白抜きのひし形がその位置です。"
+            ],
+            "Persons omitted because their measure is not finite: %d.": [
+                "有限な能力値が得られず、ヒストグラムから除外した受験者は %d 人です。"
+            ],
+            "Tasks per person: %d": [
+                "受験者あたりの課題数：%d"
+            ],
+            "No projected coefficient is available for this range. %s": [
+                "この範囲で係数を算出できる計画はありません。%s"
+            ],
+            "Variance percentages are unavailable because the total variance is zero or nonfinite.": [
+                "全分散がゼロか有限でないため、分散の割合を表示できません。"
+            ],
+            "Observed rating counts": [
+                "評点の度数"
+            ],
+            "No ratings have both a score and all required model IDs.": [
+                "評点と必要なモデル ID がそろった評定はありません。"
+            ],
+            "Check the minimum and maximum against the observed scores.": [
+                "指定した最低点・最高点を採点票の評点と照合してください。"
+            ],
+            "Ratings received by person": [
+                "受験者が受けた評点の度数"
+            ],
+            "Ratings given by rater": [
+                "評価者が付けた評点の度数"
+            ],
+            "Only observed ID and score combinations are listed. All other counts are zero.": [
+                "観測した ID と評点の組を表示します。ほかの組の度数は 0 件です。"
+            ],
+            "Each score column gives a count. Zero means this ID had no retained ratings with that score. Totals include ratings at the endpoints.": [
+                "各評点の列は度数を示します。0 件は、その ID の採用評定にその点がなかったことを表します。合計には最低点・最高点の評定も含みます。"
+            ],
+            "Open Rating diagnostics and select Use of rating categories to locate unused scores. Check the endpoints under Specify possible rating range against the rubric.": [
+                "「評定の診断」の「評定カテゴリーの使用状況」で未使用の評点を確認し、「評点の範囲を指定」の両端を採点規準と照合してください。"
+            ],
+            "With higher scores indicating better performance, a rater at -1 logit is more lenient than a rater at zero under the same scoring conditions.": [
+                "高得点ほどよい評価であれば、厳しさが −1 ロジットの評価者は、同じ採点条件で 0 ロジットの評価者より寛大です。"
+            ],
+            "Specified rubric range: %1$d to %2$d. Observed minimum: %3$d. Observed maximum: %4$d.": [
+                "採点規準で指定した範囲は %1$d～%2$d 点です。採用評定の最低点は %3$d 点、最高点は %4$d 点です。"
+            ],
+            "Range inferred from retained ratings: %1$d to %2$d. If the rubric extends beyond this range, enter its endpoints under Specify possible rating range.": [
+                "採用評定から自動判定した範囲は %1$d～%2$d 点です。採点規準の範囲がこれより広い場合は「評点の範囲を指定」で両端を入力してください。"
+            ],
+            "No retained ratings in categories %s. Common threshold estimates and standard errors are withheld.": [
+                "採用評定で一度も使われなかった評点は %s です。共通閾値の推定値と標準誤差を保留しました。"
+            ],
+            "All ratings at minimum": [
+                "すべて最低点"
+            ],
+            "All ratings at maximum": [
+                "すべて最高点"
+            ],
+            "Extreme score": [
+                "極端得点"
+            ],
+            "Extra severity by criterion (rater A minus B)": [
+                "観点ごとの追加的な厳しさの差（評価者 A − B）"
+            ],
+            "Extra severity by rater (criterion A minus B)": [
+                "評価者ごとの追加的な厳しさの差（観点 A − B）"
+            ],
+            "No two usable combinations share the selected target.": [
+                "この方向で比較できる組がありません。"
+            ],
+            "Criterion A": [
+                "観点 A"
+            ],
+            "Criterion B": [
+                "観点 B"
+            ],
+            "Contrast test unavailable": [
+                "対比の検定を保留"
+            ],
+            "Insufficient degrees of freedom": [
+                "自由度が不足"
+            ],
+            "Comparison note": [
+                "注記"
+            ],
+            "A positive difference means rater A shows more extra severity than rater B on this criterion, after accounting for each rater's overall severity.": [
+                "差が正なら、各評価者の全体的な厳しさを考慮した上で、この観点では評価者 A のほうが B よりも追加的に厳しく採点しています。"
+            ],
+            "A positive difference means this rater shows more extra severity on criterion A than on criterion B, after accounting for each criterion's difficulty.": [
+                "差が正なら、各観点の難しさを考慮した上で、この評価者は観点 B よりも A を追加的に厳しく採点しています。"
+            ],
+            "FACETS Table 14 uses the unadjusted p. The RajuSA-Welch test holds the calibration fixed. Holm adjustment covers %d tested contrasts in this direction, separately from the cell tests.": [
+                "FACETS 表14の Prob. は補正前の p 値です。RajuSA-Welch 検定では較正値を固定します。Holm 補正の対象は、この方向で検定できた %d 件の対比です。表13の検定とは別に補正します。"
+            ],
+            "Ratings for the selected combination": [
+                "選択した組の評定"
+            ],
+            "Select a rater and a criterion to list the original ratings.": [
+                "元の評定を確認するには、評価者と観点を選択してください。"
+            ],
+            "No usable ratings for this combination.": [
+                "この組には使用できる評定がありません。"
+            ],
+            "The input rows could not be matched to the local estimate.": [
+                "局所推定に使用した評定と入力行を照合できませんでした。"
+            ],
+            "Observed rating": [
+                "実際の評点"
+            ],
+            "Rating minus expected (points)": [
+                "実際の評点 − 期待評点（点）"
+            ],
+            "Expected ratings use the fitted model before the local adjustment. A negative difference means the rating was lower than expected.": [
+                "期待評点は、この組の追加的な厳しさを反映する前のモデルで計算します。差が負の行では、実際の評点が予想を下回っています。"
+            ],
+            "Heatmap of extra severity": [
+                "追加的な厳しさのヒートマップ"
+            ],
+            "Teal (+) means stricter than expected. Purple (-) means more lenient. Colour shows the size of the effect. The asterisk refers to the cell test, not a difference between raters.": [
+                "青緑（＋）は予測より厳しく、紫（−）は予測より緩い採点を示します。濃淡は効果の大きさを、＊は各組の追加的な厳しさに対する検定結果を表します。評価者間の差を検討する場合は「観点ごとに評価者を比較」を選択します。"
+            ],
+            "Raters %1$d–%2$d, criteria %3$d–%4$d": [
+                "評価者 %1$d～%2$d、観点 %3$d～%4$d"
+            ],
+            "Raters by criterion": [
+                "評価者と観点の組合せ"
+            ],
+            "Shared persons by rater pair": [
+                "評価者ペアごとの共通の受験者数"
+            ],
+            "Shared essays or recordings by rater pair": [
+                "評価者ペアごとの共有答案・録音の数"
+            ],
+            "Assign at least two raters with usable ratings to display the overlap map.": [
+                "ヒートマップを表示するには、有効な評定がある評価者を2人以上指定してください。"
+            ],
+            "A person counts once, even if the two raters scored different work.": [
+                "2人の評価者が別々の答案や録音を採点していても、共通の受験者は1人と数えます。"
+            ],
+            "Each shared essay or recording counts once per person, across all criteria. A missing ID makes the count unknown.": [
+                "同じ受験者の同じ答案・録音は、複数の観点があっても1件です。ID が欠けているペアは件数が不明です。"
+            ],
+            "A dash marks the same rater. Zero means no direct overlap. A question mark means unknown.": [
+                "ダッシュは同じ評価者、0 は直接の共有なし、？は不明を示します。"
+            ],
+            "The grey diagonal marks the same rater. A cross marks an unknown count. See the overlap table for exact counts.": [
+                "灰色の対角は同じ評価者、×は不明を示します。正確な件数は共有状況の表で確認できます。"
+            ],
+            "Rename the facet called Count before specifying rating counts.": [
+                "評定回数を指定する前に Count というファセット名を変更してください。"
+            ],
+            "Include exactly these columns in each plan: %s.": [
+                "各計画に必要な列は %s です。この列だけを指定してください。"
+            ],
+            "Count must be a positive whole number for each combination.": [
+                "各組合せの Count には正の整数を指定してください。"
+            ],
+            "Use only calibrated levels of %1$s. Check %2$s.": [
+                "%1$s には較正済みの水準だけを指定してください。%2$s を確認してください。"
+            ],
+            "Combine repeated rows for the same facet levels in a single Count.": [
+                "同じ組合せを1行にまとめ、合計回数を Count に入力してください。"
+            ],
+            "Enter a reference ability between -10 and 10 logits.": [
+                "基準能力値は −10～10 ロジットの範囲で入力してください。"
+            ],
+            "Paste the facet levels and Count for plan %s.": [
+                "計画 %s のファセットの水準と Count を貼り付けてください。"
+            ],
+            "Plan %1$s. %2$s": [
+                "計画 %1$s。%2$s"
+            ],
+            "Test information": [
+                "テスト情報量"
+            ],
+            "Conditional SE (logits)": [
+                "条件付き標準誤差（ロジット）"
+            ],
+            "Ability (logits)": [
+                "能力値（ロジット）"
+            ],
+            "Measurement precision by ability": [
+                "能力水準別の測定精度"
+            ],
+            "Precision at the reference ability": [
+                "基準能力値での測定精度"
+            ],
+            "Ratings per person": [
+                "1人あたりの評定数"
+            ],
+            "Plan A counts each distinct observed combination of facet levels once for one person.": [
+                "計画 A は、受験者1人について観測されたファセット水準の各組合せを1回ずつ使います。"
+            ],
+            "Smaller conditional SE means greater precision. Calculations assume fixed calibration and conditionally independent ratings. The dotted line marks the reference ability.": [
+                "条件付き標準誤差が小さいほど精度が高くなります。較正値を固定し、評定は条件付きで独立と仮定します。点線は基準能力値です。"
+            ],
+            "Rater fit: infit and outfit": [
+                "評価者の適合度（Infit・Outfit）"
+            ],
+            "Category use by rater": [
+                "評価者別のカテゴリー使用状況"
+            ],
+            "Assign a rater ID to show this plot.": [
+                "この図を表示するには、評価者 ID を指定してください。"
+            ],
+            "Rater fit is unavailable. Check the model summary before interpreting fit.": [
+                "評価者の適合度を表示できません。まずモデルの概要を確認してください。"
+            ],
+            "No rater has both a finite infit and a finite outfit value.": [
+                "Infit と Outfit の両方に有限な値が得られた評価者がいません。"
+            ],
+            "Each point represents one rater. The dashed lines mark the model expectation of 1. Inspect the underlying ratings before judging fit. See Facet measures for all IDs and values.": [
+                "各点が1人の評価者を表します。破線はモデルの期待値 1 です。適合度を判断する前に元の評定を確認してください。各評価者の ID と数値はファセットの測度表で確認できます。"
+            ],
+            "Raters omitted because a fit value is unavailable: %d.": [
+                "適合度の値が得られず、図から除いた評価者は %d 人です。"
+            ],
+            "Rater fit": [
+                "評価者の適合度"
+            ],
+            "Within rater (%%)": [
+                "評価者ごとの割合（%%）"
+            ],
+            "Rating category": [
+                "評点"
+            ],
+            "More than 20 categories were observed. Use the rating counts table to inspect individual scores.": [
+                "観測されたカテゴリーが20個を超えています。各評点の件数は評定数の表で確認してください。"
+            ],
+            "Each row covers one rater's complete ratings across all criteria. The total includes endpoint ratings. Zero means the category was unused.": [
+                "各行は1人の評価者が全観点で付けた有効な評定を表します。合計には最低点と最高点も含みます。0 はその評点を使わなかったことを示します。"
+            ],
+            "Percentages use the total for that rater.": [
+                "割合の分母はその評価者の評定数です。"
+            ],
+            "Only categories observed at least once across all raters are shown.": [
+                "いずれかの評価者が1回以上使った評点だけを表示します。"
+            ],
+            "Raters %1$d to %2$d": [
+                "評価者 %1$d～%2$d"
+            ],
+            "Pathway map": [
+                "パスウェイマップ"
+            ],
+            "Residual heatmap by person": [
+                "受験者別の残差ヒートマップ"
+            ],
+            "Criterion difficulty (logits)": [
+                "観点の難しさ（ロジット）"
+            ],
+            "The rating design contains disconnected groups. A common pathway map is unavailable.": [
+                "採点割当が複数の群に分かれ、互いにつながっていないため、共通のパスウェイマップを表示できません。"
+            ],
+            "No level has both a finite measure and a finite fit value.": [
+                "測度と適合度の両方に有限な値が得られた水準がありません。"
+            ],
+            "Higher points indicate stricter raters.": [
+                "上にある点ほど厳しい評価者です。"
+            ],
+            "Higher points indicate harder criteria.": [
+                "上にある点ほど得点しにくい観点です。"
+            ],
+            "The vertical line marks expected fit (1). The horizontal line marks zero logits. Points to the right of 1 show more variation than predicted.": [
+                "縦線は適合度の期待値 1、横線は 0 ロジットを示します。縦線より右にある点は予測よりばらつきが大きいことを示します。"
+            ],
+            "Vertical intervals use the adjusted SE from the pathway plot when available. See Facet measures for IDs and rating counts.": [
+                "縦の区間は、利用できる場合は適合度で調整した標準誤差を使います。ID と評定数はファセットの測度表で確認できます。"
+            ],
+            "Open diamonds indicate fixed locations without an estimated interval.": [
+                "白抜きのひし形は位置を固定した水準で、区間の推定対象外です。"
+            ],
+            "Severity and fit": [
+                "厳しさと適合度"
+            ],
+            "Difficulty and fit": [
+                "難しさと適合度"
+            ],
+            "No finite Pearson residuals are available.": [
+                "計算できる Pearson 残差がありません。"
+            ],
+            "No person has an absolute Pearson residual of at least 2.": [
+                "Pearson 残差の絶対値が2以上の評定がある受験者はいません。"
+            ],
+            "Choose a residual map page from 1 to %d.": [
+                "残差図のページは 1 から %d の間で指定してください。"
+            ],
+            "Pearson residual": [
+                "Pearson 残差"
+            ],
+            "Page %1$d of %2$d.": [
+                "全 %2$d ページのうち %1$d ページ目。"
+            ],
+            "Each cell shows the rating with the largest absolute Pearson residual. Teal (+) means higher than expected and purple (-) means lower.": [
+                "各セルには絶対値が最も大きい Pearson 残差を表示します。青緑（＋）は予測より高い評点、紫（−）は低い評点を表します。"
+            ],
+            "An asterisk marks an absolute residual of at least 2 before rounding. A dash means no retained rating. A question mark means no finite residual.": [
+                "＊は丸める前の残差の絶対値が2以上、ダッシュは有効な評定なし、？は有限な残差なしを示します。"
+            ],
+            "Largest absolute residual with its sign": [
+                "絶対値が最大の残差（符号付き）"
+            ],
+            "Ratings shown in the heatmap": [
+                "ヒートマップに対応する評定"
+            ],
+            "One row per displayed value. Ties use the first retained rating. Select Unexpected ratings for all absolute residuals of at least 2.": [
+                "図の各数値に対応する評定を1行ずつ示します。絶対値が同じ場合は、先に出現した有効な評定を使います。絶対値が2以上のすべての評定は「予想外の評定」で確認できます。"
+            ],
+            "Finite residuals": [
+                "有限な残差の数"
+            ],
+            "Ratings in cell": [
+                "セル内の評定数"
+            ],
+            "Assign the criterion column to Criterion ID for these maps.": [
+                "この図では観点の列を「観点 ID（ロング形式）」に割り当ててください。"
+            ],
+            "Check the model summary. The diagnostic map requires a model ready for interpretation.": [
+                "診断図を表示できません。モデルの概要で推定状態を確認してください。"
+            ],
+            "Rating scale": [
+                "評点尺度"
+            ],
+            "Score comparison": [
+                "評点の比較"
+            ],
+            "Person %s": [
+                "受験者 %s"
+            ],
+            "Select a person listed in Person fair averages.": [
+                "「受験者別の調整後評点」の表にある受験者を選んでください。"
+            ],
+            "Select a common rating plan to add the expected rating under the same conditions for everyone.": [
+                "共通採点計画を有効にすると、全員に同じ採点条件を適用した場合の期待評点も表示します。"
+            ],
+            "The common plan could not be used. Check the note under Person fair averages.": [
+                "共通採点計画を適用できませんでした。「受験者別の調整後評点」の表の注を確認してください。"
+            ],
+            "The line shows the conditional 95%% interval for the common-plan mean only. Calibration and plan weights are held fixed.": [
+                "横線は共通計画の期待評点だけに付く条件付き95%%区間です。評価者などの較正値と計画の重みは固定しています。"
+            ],
+            "This person's ability is fixed. No interval is estimated.": [
+                "この受験者の能力値は固定されているため、区間を推定しません。"
+            ],
+            "The common-plan interval is unavailable. Check the interval status in Person fair averages.": [
+                "共通計画の期待評点の区間を表示できません。「受験者別の調整後評点」の表で区間の状態を確認してください。"
+            ],
+            "A dash indicates an unavailable score.": [
+                "横棒（—）は、評点が得られなかった箇所を示します。"
+            ],
+            "Assign an essay or recording ID, or indicate that the person ID identifies the work.": [
+                "答案・録音 ID を指定してください。受験者 ID が答案・録音を一意に識別する場合は、その設定も使えます。"
+            ],
+            "Enter the name of the assigned criterion or another facet.": [
+                "割り当てた観点列または他のファセットの列名を入力してください。"
+            ],
+            "Ratings on the sheet excluded for missing work IDs: %d.": [
+                "採点票全体で答案・録音 ID がなく比較から除いた評定は %d 件です。"
+            ],
+            "Combinations excluded because a rater scored them more than once: %d. Check repeated entries or add an occasion to Other facets.": [
+                "同じ評価者の評定が複数あるため除いた組は %d 組です。重複を確認するか、採点機会を「その他のファセット」に追加してください。"
+            ],
+            "No matching ratings from two different raters were found for this selection.": [
+                "選択した条件では、同じ答案・録音の同じ条件に対して複数の評価者が付けた評点がありません。"
+            ],
+            "Raters gave different scores on %1$d of %2$d matched combinations.": [
+                "比較できる %2$d 組のうち %1$d 組で評価者の評点が異なりました。"
+            ],
+            "Clear the disagreements filter to see matching scores.": [
+                "一致した評点を確認するには「評点が異なる場合のみ表示」を解除してください。"
+            ],
+            "Choose a matched ratings page from 1 to %d.": [
+                "評点比較のページは 1 から %d の間で指定してください。"
+            ],
+            "Match": [
+                "組番号"
+            ],
+            "Ratings of the same work": [
+                "同じ答案・録音の評点比較"
+            ],
+            "Each match has the same person, work and other facet levels. These are observed ratings. A difference on one match does not establish rater severity.": [
+                "受験者、答案・録音、観点などの条件が同じ評点を一組にしています。実際の評点を示しており、一組の差だけで評価者の厳しさは判断できません。"
+            ],
+            "A dash means no usable rating. Match numbers link the plot to the input rows.": [
+                "横棒（—）は有効な評点がない箇所です。組番号で図と元の入力行を照合できます。"
+            ],
+            "More than 12 raters appear on this page. Use the table or narrow the selection to show the plot.": [
+                "このページには評価者が12人を超えているため、表を確認するか、条件を絞って図を表示してください。"
+            ],
+            "Scores by rater": [
+                "評価者ごとの評点"
+            ],
+            "Matched input ratings": [
+                "比較に使った評定と入力行"
+            ],
+            "Used ratings": [
+                "採用評定数"
+            ],
+            "Omitted ratings": [
+                "除外評定数"
+            ],
+            "Used (missing work ID)": [
+                "採用（答案・録音ID欠測）"
+            ],
+            "Ratings to review": [
+                "確認が必要な評定"
+            ],
+            "Counts cover entered ratings only. Check the assignment roster for missing submissions. A blank score is missing. Zero counts as a score.": [
+                "入力分のみ集計。未提出は配付簿で確認してください。空欄は欠測、規準内の0点は有効です。"
+            ],
+            "Input rows with repeated ratings: %d. The ratings were retained. Check the original rows in Ratings to review.": [
+                "重複を含む元の行は%d行です。「確認が必要な評定」で採用した行を照合してください。"
+            ],
+            "Input rows with usable ratings but no work ID: %d. Check Ratings to review before comparing the same work.": [
+                "答案・録音IDが欠けたまま採用した評定が%d行にあります。「確認が必要な評定」を参照。"
+            ],
+            "Equal totals can hide differences by criterion. Compare each rating with the training benchmark separately.": [
+                "合計点が同じでも、観点ごとに評点が異なることがあります。研修用の見本評点とも観点ごとに照合してください。"
+            ],
+            "The interval applies only to the common-plan mean. Compare it with the observed mean before considering a review of the original ratings.": [
+                "区間は共通計画の期待評点だけに対応します。原票を見直す際は観測平均と照らし合わせてください。"
+            ],
+            "Check which persons, tasks and raters link the panels. The direction of the difference is unknown.": [
+                "どちらが厳しいかは判断できません。両群をつなぐ受験者・課題・評価者の割当を確認してください。"
+            ],
+            "The interval lies above zero. The model suggests that A is more severe than B.": [
+                "区間全体が0より上です。このモデルではAの方がBより厳しいと推定されます。"
+            ],
+            "The interval lies below zero. The model suggests that B is more severe than A.": [
+                "区間全体が0より下です。このモデルではBの方がAより厳しいと推定されます。"
+            ],
+            "The interval includes zero. The direction of the severity difference remains uncertain. This does not establish equivalence.": [
+                "区間は0を含みます。どちらが厳しいかは判断を保留してください。同等とも断定できません。"
+            ],
+            "Holm p (%d tests)": [
+                "Holm補正後のp（%d件）"
+            ],
+            "Withheld (%d)": [
+                "保留（%d）"
+            ],
+            "Withheld (%1$d). %2$s": [
+                "保留（%1$d）　%2$s"
+            ],
+            "These patterns alone cannot establish a halo effect or differential facet functioning.": [
+                "この結果だけではハロー効果や群によるファセットの働きの違い（DFF）を判定できません。"
+            ],
+            "Sum of criterion weights: %s. Weights are applied as entered. SEM uses the same units as the composite score.": [
+                "観点の重みの合計は%sです。入力値をそのまま使い、測定の標準誤差（SEM）も合成得点の単位で示します。"
+            ],
+            "For a weighted average, divide each weight by the sum before entering it. For example, use 0.50, 0.30 and 0.20 for 50, 30 and 20 percent.": [
+                "加重平均にするには、各重みを合計で割って入力してください。例えば50％・30％・20％なら0.50・0.30・0.20です。"
+            ],
+            "Complete scoring occasions: %1$d. Omitted occasions with a missing score or model ID: %2$d. All fixed criteria are required.": [
+                "全観点とIDがそろった採点機会は%1$d件、欠測による除外は%2$d件です。"
+            ],
+            "Distinct raters per person in plan A: %1$d. In plan B: %2$d. Phi is not a probability of passing.": [
+                "受験者あたりの実人数は計画Aで%1$d人、計画Bで%2$d人です。Φは合格確率を表しません。"
+            ],
+            "Lenient  ←  Rater severity (logits)  →  Strict": [
+                "緩い  ←  評価者の厳しさ（ロジット）  →  厳しい"
+            ],
+            "(fixed)": [
+                "（固定）"
+            ],
+            "Higher positions indicate higher ability, difficulty or severity.": [
+                "上方ほど能力・難度が高く、採点が厳しいことを示します。"
+            ],
+            "Bold lines show the most probable category. Dotted lines show thresholds.": [
+                "太線は最も確率の高いカテゴリー、縦の点線は閾値を示します。"
+            ],
+            "* Holm-adjusted p < .05     † Test unavailable     — No estimate": [
+                "* Holm補正後の p < .05　　† 検定不能　　— 推定値なし"
+            ],
+            "Readings per person: %1$d     Tasks x raters per task    A: %2$d x %3$d    B: %4$d x %5$d": [
+                "受験者1人あたりの採点回数はともに%1$d回　　A：%2$d課題 × %3$d人　　B：%4$d課題 × %5$d人"
+            ],
+            "Check the input row numbers under Rating rows and rater overlap.": [
+                "「評定の明細と評価者間の重なり」で該当する入力行番号を確認してください。"
+            ],
+            "Both groupings": [
+                "両方を表示"
+            ],
+            "Calibration method": [
+                "較正の推定法"
+            ],
+            "Category use": [
+                "カテゴリ使用の単位"
+            ],
+            "Common thresholds (RSM)": [
+                "共通閾値（RSM）"
+            ],
+            "Compare": [
+                "比較方向"
+            ],
+            "Compare extra severity (FACETS Table 14)": [
+                "追加的な厳しさの比較（FACETS 表14）"
+            ],
+            "Compare rater or panel severity (A minus B)": [
+                "評価者・採点班の厳しさを比較（A − B）"
+            ],
+            "Compare ratings of the same work": [
+                "同じ答案・録音の評点を比較"
+            ],
+            "Compare scores for one person": [
+                "受験者の評点を比較"
+            ],
+            "Compare scoring plans with a fixed criterion composite.": [
+                "固定観点の合成得点で採点計画を比較します。"
+            ],
+            "Conditional standard error": [
+                "条件付き標準誤差"
+            ],
+            "Criteria within each rater": [
+                "評価者ごとに観点を比較"
+            ],
+            "Criterion (wide)": [
+                "観点名（ワイド形式）"
+            ],
+            "Criterion ID (long format)": [
+                "観点 ID（ロング形式）"
+            ],
+            "Criterion for thresholds and curves (blank for all)": [
+                "閾値と確率曲線に表示する観点（空欄で全観点）"
+            ],
+            "Criterion scores (wide format)": [
+                "観点別評点（ワイド形式）"
+            ],
+            "Criterion,Weight; …": [
+                "Criterion,Weight; …"
+            ],
+            "Each facet separately": [
+                "ファセット別"
+            ],
+            "Equal weights for observed combinations": [
+                "観測された組合せに等しい重み"
+            ],
+            "Essay or recording": [
+                "答案・録音"
+            ],
+            "Essay or recording ID (optional)": [
+                "答案・録音 ID（任意）"
+            ],
+            "Explore task and rater counts": [
+                "課題数と評価者数を指定して比較"
+            ],
+            "Facet column (long)": [
+                "ファセット列名（ロング形式）"
+            ],
+            "Facet,Level,Anchor; …": [
+                "Facet,Level,Anchor; …"
+            ],
+            "Fit statistics in measure tables": [
+                "測度表の適合度統計量"
+            ],
+            "Fix known facet locations or abilities (anchors)": [
+                "既知のファセット位置・能力値を固定（アンカー）"
+            ],
+            "Fixed criteria and variance components": [
+                "固定観点と分散成分"
+            ],
+            "For nested designs, enter raters per task.": [
+                "入れ子計画では課題ごとの評価者数を入力します。"
+            ],
+            "G-Study and D-Study": [
+                "G-Study と D-Study"
+            ],
+            "Horizontal axis": [
+                "横軸"
+            ],
+            "Increment": [
+                "増分"
+            ],
+            "Infit": [
+                "Infit"
+            ],
+            "Inspect assignments without fitting the model": [
+                "モデル推定前に採点割当のみ点検"
+            ],
+            "Inspect ratings for one combination": [
+                "選択した組の評定を確認"
+            ],
+            "Inspect scoring sheets, estimate person measures and rater severity, and compare scoring plans.": [
+                "採点票を点検し、個人測度と評価者の厳しさを推定し、採点計画を比較します。"
+            ],
+            "Joint maximum likelihood (JML)": [
+                "同時最尤法（JML）"
+            ],
+            "List essays or recordings scored by both panels": [
+                "両班が採点した答案・録音を一覧にする"
+            ],
+            "Many-Facet Rasch Models": [
+                "多相ラッシュモデル"
+            ],
+            "Maps and category curves": [
+                "測定地図とカテゴリ確率曲線"
+            ],
+            "Marginal maximum likelihood (MML)": [
+                "周辺最尤法（MML）"
+            ],
+            "Matched ratings page": [
+                "評点比較のページ"
+            ],
+            "Maximum": [
+                "最高点"
+            ],
+            "Measurement model": [
+                "測定モデル"
+            ],
+            "Minimum": [
+                "最低点"
+            ],
+            "No, nested by task": [
+                "入れ子（別評価者）"
+            ],
+            "Number of ratings": [
+                "評定数"
+            ],
+            "One column per criterion": [
+                "観点ごとに1列"
+            ],
+            "One rating column": [
+                "評点が1列"
+            ],
+            "Only persons with an absolute residual of at least 2": [
+                "残差の絶対値が2以上の評定がある受験者のみ"
+            ],
+            "Only show disagreements": [
+                "評点が異なる場合のみ表示"
+            ],
+            "Other facets (e.g. task)": [
+                "他のファセット（課題など）"
+            ],
+            "Outfit": [
+                "Outfit"
+            ],
+            "Panel A (IDs separated by commas)": [
+                "パネル A（ID をカンマで区切る）"
+            ],
+            "Panel B (IDs separated by commas)": [
+                "パネル B（ID をカンマで区切る）"
+            ],
+            "Percentage within each rater": [
+                "評価者ごとの割合"
+            ],
+            "Person (blank for first in table)": [
+                "受験者（空欄なら表の先頭）"
+            ],
+            "Person ID": [
+                "受験者 ID"
+            ],
+            "Person scores and reference plan": [
+                "個人得点と共通の採点計画"
+            ],
+            "Plan (commas, rows separated by ;)": [
+                "採点計画（列は , 行は ; で区切る）"
+            ],
+            "Plan A": [
+                "計画 A"
+            ],
+            "Plan A · Raters": [
+                "計画 A　評価者数"
+            ],
+            "Plan A · Tasks": [
+                "計画 A　課題数"
+            ],
+            "Plan B (optional)": [
+                "計画 B（任意）"
+            ],
+            "Plan B · Raters": [
+                "計画 B　評価者数"
+            ],
+            "Plan B · Tasks": [
+                "計画 B　課題数"
+            ],
+            "Plot measurement precision": [
+                "測定精度を図示"
+            ],
+            "Plug-in mean squares (Table 7 style)": [
+                "測度を代入した平均平方（Table 7 形式）"
+            ],
+            "Posterior-integrated mean squares": [
+                "事後分布で積分した平均平方"
+            ],
+            "Rater ID": [
+                "評価者 ID"
+            ],
+            "Rater ID (optional)": [
+                "評価者 ID（任意）"
+            ],
+            "Rater and panel comparisons": [
+                "評価者・パネル間の比較"
+            ],
+            "Rater overlap heatmap": [
+                "評価者間の共有状況のヒートマップ"
+            ],
+            "Rater-by-criterion bias (FACETS Table 13)": [
+                "評価者×観点のバイアス（FACETS 表13）"
+            ],
+            "Raters within each criterion": [
+                "観点ごとに評価者を比較"
+            ],
+            "Rating (long format)": [
+                "評点（ロング形式）"
+            ],
+            "Rating counts by person and rater": [
+                "受験者別・評価者別の評点度数"
+            ],
+            "Rating diagnostics": [
+                "評定の診断"
+            ],
+            "Rating format": [
+                "採点票の形式"
+            ],
+            "Reference plan": [
+                "共通の採点計画"
+            ],
+            "Release each fixed ability in turn": [
+                "固定した能力値を1件ずつ解除"
+            ],
+            "Residual PCA (first contrast)": [
+                "残差の主成分分析（第1主成分）"
+            ],
+            "Residual grouping": [
+                "残差の集計単位"
+            ],
+            "Residual map page": [
+                "残差図のページ"
+            ],
+            "Same raters across tasks?": [
+                "評価者と課題の割当"
+            ],
+            "Save Fair(M)": [
+                "Fair(M) を保存"
+            ],
+            "Save person measure (EAP or JML)": [
+                "個人測度を保存（EAP または JML）"
+            ],
+            "Score everyone on a common rating plan": [
+                "共通採点計画で全員の期待評点を算出"
+            ],
+            "Scoring sheet and shared work": [
+                "採点票と共有答案"
+            ],
+            "Shared units": [
+                "共有の単位"
+            ],
+            "Show R script": [
+                "R スクリプトを表示"
+            ],
+            "Show a target coefficient": [
+                "目標の係数を表示"
+            ],
+            "Show rating rows and rater overlap": [
+                "評定行と評価者間の重なりを表示"
+            ],
+            "Show the corresponding input rows": [
+                "対応する入力行を表示"
+            ],
+            "Specify combinations and weights": [
+                "組合せと重みを指定"
+            ],
+            "Specify fixed criterion weights": [
+                "固定観点の重みを指定"
+            ],
+            "Specify one or two rating plans": [
+                "採点計画を1案または2案指定する"
+            ],
+            "Specify possible rating range": [
+                "評点の範囲を指定"
+            ],
+            "Target coefficient": [
+                "目標の係数"
+            ],
+            "Task ID": [
+                "課題 ID"
+            ],
+            "Thresholds and discrimination by criterion (GMFRM)": [
+                "観点別の閾値と識別力（GMFRM）"
+            ],
+            "Thresholds by criterion (PCM)": [
+                "観点別の閾値（PCM）"
+            ],
+            "Use criteria for the pathway and residual maps": [
+                "パスウェイマップと残差図を観点別に表示"
+            ],
+            "Use the person ID as the essay or recording ID": [
+                "受験者 ID を答案・録音 ID としても使う"
+            ],
+            "Value to include": [
+                "表示する値"
+            ],
+            "Vertical axis": [
+                "縦軸"
+            ],
+            "Yes, crossed": [
+                "交差（同一評価者）"
+            ],
+            "Rater severity contrasts": [
+                "評価者の厳しさの比較"
+            ],
+            "Compare one rater with two others on the same writing rubric.": [
+                "同じ作文ルーブリックで、評価者1人と他の2人の平均を比較します。"
+            ],
+            "Person measures and fair averages": [
+                "個人の能力推定値と調整平均"
+            ],
+            "Save JML measures and Fair(M) beside the original ratings.": [
+                "通常JMLの個人能力推定値と Fair(M) を採点票の列に保存します。"
+            ],
+            "Scoring plans for a fixed rubric": [
+                "観点を固定した採点計画"
+            ],
+            "Compare two raters on one task with one rater on two tasks.": [
+                "1課題を2人で採点する案と、2課題を1人で採点する案を比較します。"
+            ]
+        }
+    },
+    "code": "ja"
+}

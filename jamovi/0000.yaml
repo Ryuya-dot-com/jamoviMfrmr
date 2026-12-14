@@ -1,0 +1,40 @@
+---
+title: MFRM & G-theory
+name: jamoviMfrmr
+version: 0.1.0
+jms: '1.0'
+minApp: 2.7.41
+usesNative: true
+authors:
+  - Ryuya Komuro
+maintainer: Ryuya Komuro <ryuya.komuro.c4@tohoku.ac.jp>
+description: >-
+  Inspect scoring sheets, estimate person measures and rater severity, and
+  compare scoring plans.
+analyses:
+  - title: G-Study and D-Study
+    name: generalizability
+    ns: jamoviMfrmr
+    category: analyses
+    menuGroup: MFRM
+    menuTitle: G-Study and D-Study
+    description: Compare scoring plans with a fixed criterion composite.
+  - title: Many-Facet Rasch Models
+    name: ratingScale
+    ns: jamoviMfrmr
+    category: analyses
+    menuGroup: MFRM
+    menuTitle: Many-Facet Rasch Models
+    description: Inspect scoring sheets and estimate person and facet measures.
+datasets:
+  - name: Rater severity contrasts
+    path: rubric-comparisons.omv
+    description: Compare one rater with two others on the same writing rubric.
+  - name: Person measures and fair averages
+    path: rubric-jml.omv
+    description: Save JML measures and Fair(M) beside the original ratings.
+  - name: Scoring plans for a fixed rubric
+    path: rubric-planning.omv
+    description: Compare two raters on one task with one rater on two tasks.
+
+...

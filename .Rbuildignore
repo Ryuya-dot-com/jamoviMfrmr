@@ -1,0 +1,8 @@
+^build$
+^data$
+^temp$
+^.*[.]jmo$
+^jamovi$
+^tools$
+^README.*$
+^NOTICE.*$

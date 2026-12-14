@@ -1,0 +1,306 @@
+---
+name: ratingScale
+title: Many-Facet Rasch Models
+jus: '3.0'
+compilerMode: tame
+children:
+  - type: ComboBox
+    name: layout
+  - type: CheckBox
+    name: inspectOnly
+  - type: VariableSupplier
+    persistentItems: false
+    stretchFactor: 1
+    children:
+      - type: TargetLayoutBox
+        label: Person ID
+        children:
+          - type: VariablesListBox
+            name: person
+            isTarget: true
+            maxItemCount: 1
+      - type: TargetLayoutBox
+        label: Rater ID (optional)
+        children:
+          - type: VariablesListBox
+            name: rater
+            isTarget: true
+            maxItemCount: 1
+      - type: TargetLayoutBox
+        label: Essay or recording ID (optional)
+        children:
+          - type: VariablesListBox
+            name: responseId
+            isTarget: true
+            maxItemCount: 1
+      - type: TargetLayoutBox
+        label: Other facets (e.g. task)
+        children:
+          - type: VariablesListBox
+            name: facets
+            isTarget: true
+            height: small
+      - type: TargetLayoutBox
+        label: Criterion ID (long format)
+        children:
+          - type: VariablesListBox
+            name: criterion
+            isTarget: true
+            maxItemCount: 1
+            enable: (layout:long)
+      - type: TargetLayoutBox
+        label: Rating (long format)
+        children:
+          - type: VariablesListBox
+            name: score
+            isTarget: true
+            maxItemCount: 1
+            enable: (layout:long)
+      - type: TargetLayoutBox
+        label: Criterion scores (wide format)
+        children:
+          - type: VariablesListBox
+            name: criteria
+            isTarget: true
+            height: small
+            enable: (layout:wide)
+  - type: ComboBox
+    name: measurementModel
+  - type: ComboBox
+    name: estimationMethod
+  - type: CheckBox
+    name: specifyRange
+  - type: TextBox
+    name: ratingMin
+    enable: (specifyRange)
+    format: number
+    width: small
+  - type: TextBox
+    name: ratingMax
+    enable: (specifyRange)
+    format: number
+    width: small
+  - type: CollapseBox
+    label: Scoring sheet and shared work
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: personIsPerformance
+      - type: CheckBox
+        name: showAssignment
+      - type: CheckBox
+        name: overlapMap
+      - type: ComboBox
+        name: overlapUnit
+        enable: (overlapMap)
+      - type: CheckBox
+        name: ratingCounts
+      - type: CheckBox
+        name: matchedWork
+      - type: TextBox
+        name: workPerson
+        enable: (matchedWork)
+        format: string
+        width: large
+      - type: TextBox
+        name: workResponse
+        enable: (matchedWork)
+        format: string
+        width: large
+      - type: TextBox
+        name: workWideCriterion
+        enable: (matchedWork)
+        format: string
+        width: large
+      - type: TextBox
+        name: workFacet
+        enable: (matchedWork)
+        format: string
+        width: large
+      - type: TextBox
+        name: workLevel
+        enable: (matchedWork)
+        format: string
+        width: large
+      - type: CheckBox
+        name: workDifferences
+        enable: (matchedWork)
+      - type: TextBox
+        name: workPage
+        enable: (matchedWork)
+        format: number
+        width: small
+  - type: CollapseBox
+    label: Person scores and reference plan
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: fairAverage
+      - type: CheckBox
+        name: commonPlan
+        enable: (fairAverage)
+      - type: ComboBox
+        name: planMode
+        enable: (commonPlan)
+      - type: TextBox
+        name: planCells
+        enable: (planMode:custom)
+        format: string
+        width: large
+      - type: CheckBox
+        name: scoreComparison
+        enable: (fairAverage)
+      - type: TextBox
+        name: scorePerson
+        enable: (scoreComparison)
+        format: string
+        width: large
+      - type: Output
+        name: measure
+      - type: Output
+        name: fair
+  - type: CollapseBox
+    label: Rater and panel comparisons
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: raterForest
+      - type: CheckBox
+        name: compareRaters
+      - type: TextBox
+        name: panelA
+        enable: (compareRaters)
+        format: string
+        width: large
+      - type: TextBox
+        name: panelB
+        enable: (compareRaters)
+        format: string
+        width: large
+      - type: CheckBox
+        name: showPanelLinks
+        enable: (compareRaters)
+      - type: CheckBox
+        name: useAnchors
+      - type: TextBox
+        name: anchorCells
+        enable: (useAnchors)
+        format: string
+        width: large
+      - type: CheckBox
+        name: benchmarkSensitivity
+        enable: (compareRaters && useAnchors)
+  - type: CollapseBox
+    label: Rating diagnostics
+    collapsed: true
+    children:
+      - type: ComboBox
+        name: fitStatistic
+      - type: CheckBox
+        name: unexpectedRatings
+      - type: CheckBox
+        name: raterAgreement
+      - type: CheckBox
+        name: categoryUse
+      - type: CheckBox
+        name: raterFitPlot
+      - type: CheckBox
+        name: raterCategoryPlot
+      - type: ComboBox
+        name: raterCategoryUnit
+        enable: (raterCategoryPlot)
+      - type: CheckBox
+        name: residualPca
+      - type: ComboBox
+        name: pcaGrouping
+        enable: (residualPca)
+  - type: CollapseBox
+    label: Rater-by-criterion bias
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: raterCriterionBias
+      - type: CheckBox
+        name: biasHeatmap
+        enable: (raterCriterionBias)
+      - type: CheckBox
+        name: biasContrasts
+        enable: (raterCriterionBias)
+      - type: ComboBox
+        name: biasDirection
+        enable: (biasContrasts)
+      - type: CheckBox
+        name: biasRatings
+        enable: (raterCriterionBias)
+      - type: TextBox
+        name: biasRaterLevel
+        enable: (biasRatings)
+        format: string
+        width: large
+      - type: TextBox
+        name: biasCriterionLevel
+        enable: (biasRatings)
+        format: string
+        width: large
+  - type: CollapseBox
+    label: Maps and category curves
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: wrightMap
+      - type: CheckBox
+        name: categoryCurves
+      - type: TextBox
+        name: shownCriterion
+        format: string
+        width: large
+      - type: CheckBox
+        name: pathwayMap
+      - type: ComboBox
+        name: pathwayStatistic
+        enable: (pathwayMap)
+      - type: CheckBox
+        name: residualMap
+      - type: CheckBox
+        name: residualFlagged
+        enable: (residualMap)
+      - type: CheckBox
+        name: residualDetails
+        enable: (residualMap)
+      - type: TextBox
+        name: residualPage
+        enable: (residualMap)
+        format: number
+        width: small
+      - type: CheckBox
+        name: mapsByCriterion
+  - type: CollapseBox
+    label: Measurement precision by ability
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: precisionCurve
+      - type: ComboBox
+        name: precisionMetric
+        enable: (precisionCurve)
+      - type: TextBox
+        name: precisionTheta
+        enable: (precisionCurve)
+        format: number
+        width: small
+      - type: CheckBox
+        name: precisionCustom
+        enable: (precisionCurve)
+      - type: TextBox
+        name: precisionPlanA
+        enable: (precisionCustom)
+        format: string
+        width: large
+      - type: TextBox
+        name: precisionPlanB
+        enable: (precisionCustom)
+        format: string
+        width: large
+  - type: CheckBox
+    name: showRScript
+...

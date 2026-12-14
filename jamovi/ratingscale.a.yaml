@@ -1,0 +1,435 @@
+---
+name: ratingScale
+title: Many-Facet Rasch Models
+menuGroup: MFRM
+version: 1.0.0
+jas: '1.2'
+weightsSupport: none
+completeWhenFilled: false
+description:
+  main: Inspect scoring sheets and estimate person and facet measures.
+options:
+  - name: data
+    type: Data
+  - name: layout
+    title: Rating format
+    type: List
+    options:
+      - name: long
+        title: One rating column
+      - name: wide
+        title: One column per criterion
+    default: long
+  - name: inspectOnly
+    title: Inspect assignments without fitting the model
+    type: Bool
+    default: false
+  - name: person
+    title: Person ID
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: rater
+    title: Rater ID (optional)
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: responseId
+    title: Essay or recording ID (optional)
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: facets
+    title: Other facets (e.g. task)
+    type: Variables
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: criterion
+    title: Criterion ID (long format)
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: score
+    title: Rating (long format)
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - ordinal
+      - continuous
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: criteria
+    title: Criterion scores (wide format)
+    type: Variables
+    required: false
+    default: null
+    suggested:
+      - ordinal
+      - continuous
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: measurementModel
+    title: Measurement model
+    type: List
+    options:
+      - name: RSM
+        title: Common thresholds (RSM)
+      - name: PCM
+        title: Thresholds by criterion (PCM)
+      - name: GMFRM
+        title: Thresholds and discrimination by criterion (GMFRM)
+    default: RSM
+  - name: estimationMethod
+    title: Calibration method
+    type: List
+    options:
+      - name: MML
+        title: Marginal maximum likelihood (MML)
+      - name: JML
+        title: Joint maximum likelihood (JML)
+    default: MML
+  - name: specifyRange
+    title: Specify possible rating range
+    type: Bool
+    default: false
+  - name: ratingMin
+    title: Minimum
+    type: Integer
+    default: 0
+  - name: ratingMax
+    title: Maximum
+    type: Integer
+    default: 4
+  - name: personIsPerformance
+    title: Use the person ID as the essay or recording ID
+    type: Bool
+    default: false
+  - name: showAssignment
+    title: Show rating rows and rater overlap
+    type: Bool
+    default: false
+  - name: overlapMap
+    title: Rater overlap heatmap
+    type: Bool
+    default: false
+  - name: overlapUnit
+    title: Shared units
+    type: List
+    options:
+      - name: performances
+        title: Shared essays or recordings
+      - name: persons
+        title: Shared persons
+    default: performances
+  - name: ratingCounts
+    title: Rating counts by person and rater
+    type: Bool
+    default: false
+  - name: matchedWork
+    title: Compare ratings of the same work
+    type: Bool
+    default: false
+  - name: workPerson
+    title: Person
+    type: String
+    default: ''
+  - name: workResponse
+    title: Essay or recording
+    type: String
+    default: ''
+  - name: workWideCriterion
+    title: Criterion (wide)
+    type: String
+    default: ''
+  - name: workFacet
+    title: Facet column (long)
+    type: String
+    default: ''
+  - name: workLevel
+    title: Value to include
+    type: String
+    default: ''
+  - name: workDifferences
+    title: Only show disagreements
+    type: Bool
+    default: false
+  - name: workPage
+    title: Matched ratings page
+    type: Integer
+    min: 1
+    default: 1
+  - name: fairAverage
+    title: Person fair averages
+    type: Bool
+    default: false
+  - name: commonPlan
+    title: Score everyone on a common rating plan
+    type: Bool
+    default: false
+  - name: planMode
+    title: Reference plan
+    type: List
+    options:
+      - name: observed
+        title: Equal weights for observed combinations
+      - name: custom
+        title: Specify combinations and weights
+    default: observed
+  - name: planCells
+    title: Plan (commas, rows separated by ;)
+    type: String
+    default: ''
+  - name: scoreComparison
+    title: Compare scores for one person
+    type: Bool
+    default: false
+  - name: scorePerson
+    title: Person (blank for first in table)
+    type: String
+    default: ''
+  - name: measure
+    title: Save person measure (EAP or JML)
+    type: Output
+  - name: fair
+    title: Save Fair(M)
+    type: Output
+  - name: raterForest
+    title: Rater severity (forest plot)
+    type: Bool
+    default: true
+  - name: compareRaters
+    title: Compare rater or panel severity (A minus B)
+    type: Bool
+    default: false
+  - name: panelA
+    title: Panel A (IDs separated by commas)
+    type: String
+    default: ''
+  - name: panelB
+    title: Panel B (IDs separated by commas)
+    type: String
+    default: ''
+  - name: showPanelLinks
+    title: List essays or recordings scored by both panels
+    type: Bool
+    default: false
+  - name: useAnchors
+    title: Fix known facet locations or abilities (anchors)
+    type: Bool
+    default: false
+  - name: anchorCells
+    title: Facet,Level,Anchor; …
+    type: String
+    default: ''
+  - name: benchmarkSensitivity
+    title: Release each fixed ability in turn
+    type: Bool
+    default: false
+  - name: fitStatistic
+    title: Fit statistics in measure tables
+    type: List
+    options:
+      - name: posterior
+        title: Posterior-integrated mean squares
+      - name: plugin
+        title: Plug-in mean squares (Table 7 style)
+    default: posterior
+  - name: unexpectedRatings
+    title: Unexpected ratings
+    type: Bool
+    default: false
+  - name: raterAgreement
+    title: Exact agreement between raters
+    type: Bool
+    default: false
+  - name: categoryUse
+    title: Use of rating categories
+    type: Bool
+    default: false
+  - name: raterFitPlot
+    title: 'Rater fit: infit and outfit'
+    type: Bool
+    default: false
+  - name: raterCategoryPlot
+    title: Category use by rater
+    type: Bool
+    default: false
+  - name: raterCategoryUnit
+    title: Category use
+    type: List
+    options:
+      - name: percent
+        title: Percentage within each rater
+      - name: count
+        title: Number of ratings
+    default: percent
+  - name: residualPca
+    title: Residual PCA (first contrast)
+    type: Bool
+    default: false
+  - name: pcaGrouping
+    title: Residual grouping
+    type: List
+    options:
+      - name: facet
+        title: Each facet separately
+      - name: overall
+        title: Joint rating contexts
+      - name: both
+        title: Both groupings
+    default: facet
+  - name: raterCriterionBias
+    title: Rater-by-criterion bias (FACETS Table 13)
+    type: Bool
+    default: false
+  - name: biasHeatmap
+    title: Heatmap of extra severity
+    type: Bool
+    default: false
+  - name: biasContrasts
+    title: Compare extra severity (FACETS Table 14)
+    type: Bool
+    default: false
+  - name: biasDirection
+    title: Compare
+    type: List
+    options:
+      - name: raters
+        title: Raters within each criterion
+      - name: criteria
+        title: Criteria within each rater
+    default: raters
+  - name: biasRatings
+    title: Inspect ratings for one combination
+    type: Bool
+    default: false
+  - name: biasRaterLevel
+    title: Rater
+    type: String
+    default: ''
+  - name: biasCriterionLevel
+    title: Criterion
+    type: String
+    default: ''
+  - name: wrightMap
+    title: Wright map
+    type: Bool
+    default: false
+  - name: categoryCurves
+    title: Category probability curves
+    type: Bool
+    default: false
+  - name: shownCriterion
+    title: Criterion for thresholds and curves (blank for all)
+    type: String
+    default: ''
+  - name: pathwayMap
+    title: Pathway map
+    type: Bool
+    default: false
+  - name: pathwayStatistic
+    title: Horizontal axis
+    type: List
+    options:
+      - name: infit
+        title: Infit
+      - name: outfit
+        title: Outfit
+    default: infit
+  - name: residualMap
+    title: Residual heatmap by person
+    type: Bool
+    default: false
+  - name: residualFlagged
+    title: Only persons with an absolute residual of at least 2
+    type: Bool
+    default: false
+  - name: residualDetails
+    title: Show the corresponding input rows
+    type: Bool
+    default: true
+  - name: residualPage
+    title: Residual map page
+    type: Integer
+    min: 1
+    default: 1
+  - name: mapsByCriterion
+    title: Use criteria for the pathway and residual maps
+    type: Bool
+    default: false
+  - name: precisionCurve
+    title: Plot measurement precision
+    type: Bool
+    default: false
+  - name: precisionMetric
+    title: Vertical axis
+    type: List
+    options:
+      - name: se
+        title: Conditional standard error
+      - name: information
+        title: Test information
+    default: se
+  - name: precisionTheta
+    title: Reference ability (logits)
+    type: Number
+    min: -10
+    max: 10
+    default: 0
+  - name: precisionCustom
+    title: Specify one or two rating plans
+    type: Bool
+    default: false
+  - name: precisionPlanA
+    title: Plan A
+    type: String
+    default: ''
+  - name: precisionPlanB
+    title: Plan B (optional)
+    type: String
+    default: ''
+  - name: showRScript
+    title: Show R script
+    type: Bool
+    default: false
+...

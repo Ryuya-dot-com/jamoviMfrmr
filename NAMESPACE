@@ -1,0 +1,4 @@
+export(ratingScale)
+export(generalizability)
+importFrom(rlang,.data)
+importFrom(graphics,plot)

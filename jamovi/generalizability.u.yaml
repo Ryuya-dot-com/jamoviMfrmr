@@ -1,0 +1,164 @@
+---
+name: generalizability
+title: G-Study and D-Study
+jus: '3.0'
+compilerMode: tame
+children:
+  - type: ComboBox
+    name: layout
+  - type: VariableSupplier
+    persistentItems: false
+    stretchFactor: 1
+    children:
+      - type: TargetLayoutBox
+        label: Person ID
+        children:
+          - type: VariablesListBox
+            name: person
+            isTarget: true
+            maxItemCount: 1
+      - type: TargetLayoutBox
+        label: Rater ID
+        children:
+          - type: VariablesListBox
+            name: rater
+            isTarget: true
+            maxItemCount: 1
+      - type: TargetLayoutBox
+        label: Task ID
+        children:
+          - type: VariablesListBox
+            name: task
+            isTarget: true
+            maxItemCount: 1
+      - type: TargetLayoutBox
+        label: Essay or recording ID (optional)
+        children:
+          - type: VariablesListBox
+            name: responseId
+            isTarget: true
+            maxItemCount: 1
+      - type: TargetLayoutBox
+        label: Criterion ID (long format)
+        children:
+          - type: VariablesListBox
+            name: criterion
+            isTarget: true
+            maxItemCount: 1
+            enable: (layout:long)
+      - type: TargetLayoutBox
+        label: Rating (long format)
+        children:
+          - type: VariablesListBox
+            name: score
+            isTarget: true
+            maxItemCount: 1
+            enable: (layout:long)
+      - type: TargetLayoutBox
+        label: Criterion scores (wide format)
+        children:
+          - type: VariablesListBox
+            name: criteria
+            isTarget: true
+            height: small
+            enable: (layout:wide)
+  - type: ComboBox
+    name: design
+  - type: Label
+    label: For nested designs, enter raters per task.
+    heading: false
+  - type: TextBox
+    name: tasksA
+    format: number
+    width: small
+  - type: TextBox
+    name: ratersA
+    format: number
+    width: small
+  - type: TextBox
+    name: tasksB
+    format: number
+    width: small
+  - type: TextBox
+    name: ratersB
+    format: number
+    width: small
+  - type: CollapseBox
+    label: Scoring sheet and shared work
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: showAssignment
+      - type: CheckBox
+        name: overlapMap
+      - type: ComboBox
+        name: overlapUnit
+        enable: (overlapMap)
+  - type: CollapseBox
+    label: Fixed criteria and variance components
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: customWeights
+      - type: TextBox
+        name: weightCells
+        enable: (customWeights)
+        format: string
+        width: large
+      - type: CheckBox
+        name: variancePlot
+  - type: CollapseBox
+    label: D-study projections
+    collapsed: true
+    children:
+      - type: CheckBox
+        name: planPlot
+      - type: CheckBox
+        name: planGuide
+        enable: (planPlot)
+      - type: TextBox
+        name: planTarget
+        enable: (planGuide)
+        format: number
+        width: small
+      - type: CheckBox
+        name: customProjection
+      - type: Label
+        label: Tasks per person
+        heading: false
+      - type: TextBox
+        name: taskFrom
+        enable: (customProjection)
+        format: number
+        width: small
+      - type: TextBox
+        name: taskTo
+        enable: (customProjection)
+        format: number
+        width: small
+      - type: TextBox
+        name: taskBy
+        enable: (customProjection)
+        format: number
+        width: small
+      - type: Label
+        label: Raters
+        heading: false
+      - type: TextBox
+        name: raterFrom
+        enable: (customProjection)
+        format: number
+        width: small
+      - type: TextBox
+        name: raterTo
+        enable: (customProjection)
+        format: number
+        width: small
+      - type: TextBox
+        name: raterBy
+        enable: (customProjection)
+        format: number
+        width: small
+  - type: CheckBox
+    name: showRScript
+...

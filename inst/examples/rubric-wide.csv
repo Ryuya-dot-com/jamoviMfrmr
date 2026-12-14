@@ -1,0 +1,16 @@
+Person,EssayID,Rater,Task,Content,Organization,Language
+P01,E01,R01,Essay A,1,0,1
+P01,E02,R02,Essay B,1,1,2
+P02,E03,R01,Essay A,1,2,1
+P02,E03,R02,Essay A,2,1,2
+P02,E04,R03,Essay B,1,2,2
+P03,E05,R02,Essay A,2,1,2
+P03,E06,R03,Essay B,2,,1
+P04,E07,R03,Essay A,3,2,2
+P04,E07,R01,Essay A,2,2,1
+P04,E08,R02,Essay B,2,2,3
+P05,E09,R03,Essay A,1,1,2
+P05,E10,R01,Essay B,2,2,1
+P06,E11,R02,Essay A,3,2,3
+P06,E11,R03,Essay A,2,3,2
+P06,E12,R01,Essay B,3,2,2

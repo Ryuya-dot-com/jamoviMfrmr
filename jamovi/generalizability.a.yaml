@@ -1,0 +1,217 @@
+---
+name: generalizability
+title: G-Study and D-Study
+menuGroup: MFRM
+version: 1.0.0
+jas: '1.2'
+weightsSupport: none
+completeWhenFilled: false
+description:
+  main: Compare scoring plans with a fixed criterion composite.
+options:
+  - name: data
+    type: Data
+  - name: layout
+    title: Rating format
+    type: List
+    options:
+      - name: wide
+        title: One column per criterion
+      - name: long
+        title: One rating column
+    default: wide
+  - name: person
+    title: Person ID
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: rater
+    title: Rater ID
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: task
+    title: Task ID
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: responseId
+    title: Essay or recording ID (optional)
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: criterion
+    title: Criterion ID (long format)
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - id
+      - nominal
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: score
+    title: Rating (long format)
+    type: Variable
+    required: false
+    default: null
+    suggested:
+      - ordinal
+      - continuous
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: criteria
+    title: Criterion scores (wide format)
+    type: Variables
+    required: false
+    default: null
+    suggested:
+      - ordinal
+      - continuous
+    permitted:
+      - factor
+      - numeric
+      - id
+  - name: design
+    title: Same raters across tasks?
+    type: List
+    options:
+      - name: crossed
+        title: Yes, crossed
+      - name: nested
+        title: No, nested by task
+    default: crossed
+  - name: tasksA
+    title: Plan A · Tasks
+    type: Integer
+    min: 1
+    default: 1
+  - name: ratersA
+    title: Plan A · Raters
+    type: Integer
+    min: 1
+    default: 2
+  - name: tasksB
+    title: Plan B · Tasks
+    type: Integer
+    min: 1
+    default: 2
+  - name: ratersB
+    title: Plan B · Raters
+    type: Integer
+    min: 1
+    default: 1
+  - name: showAssignment
+    title: Show rating rows and rater overlap
+    type: Bool
+    default: false
+  - name: overlapMap
+    title: Rater overlap heatmap
+    type: Bool
+    default: false
+  - name: overlapUnit
+    title: Shared units
+    type: List
+    options:
+      - name: performances
+        title: Shared essays or recordings
+      - name: persons
+        title: Shared persons
+    default: performances
+  - name: customWeights
+    title: Specify fixed criterion weights
+    type: Bool
+    default: false
+  - name: weightCells
+    title: Criterion,Weight; …
+    type: String
+    default: ''
+  - name: variancePlot
+    title: Composite variance components
+    type: Bool
+    default: true
+  - name: planPlot
+    title: Projected coefficients by scoring plan
+    type: Bool
+    default: true
+  - name: planGuide
+    title: Show a target coefficient
+    type: Bool
+    default: false
+  - name: planTarget
+    title: Target coefficient
+    type: Number
+    min: 0
+    max: 1
+    default: 0.8
+  - name: customProjection
+    title: Explore task and rater counts
+    type: Bool
+    default: false
+  - name: taskFrom
+    title: From
+    type: Integer
+    min: 1
+    default: 1
+  - name: taskTo
+    title: To
+    type: Integer
+    min: 1
+    default: 6
+  - name: taskBy
+    title: Increment
+    type: Integer
+    min: 1
+    default: 1
+  - name: raterFrom
+    title: From
+    type: Integer
+    min: 1
+    default: 1
+  - name: raterTo
+    title: To
+    type: Integer
+    min: 1
+    default: 3
+  - name: raterBy
+    title: Increment
+    type: Integer
+    min: 1
+    default: 1
+  - name: showRScript
+    title: Show R script
+    type: Bool
+    default: false
+...

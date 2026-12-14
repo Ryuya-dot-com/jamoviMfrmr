@@ -1,0 +1,12 @@
+---
+name: generalizability
+title: G-Study and D-Study
+jrs: '1.1'
+refs:
+  - mfrmr
+items:
+  - name: report
+    type: Group
+    title: ''
+    items: []
+...
