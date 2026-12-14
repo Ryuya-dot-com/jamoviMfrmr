@@ -7,7 +7,10 @@ Description: Inspect long and criterion-wide scoring sheets, estimate person
     measures and rater severity, diagnose rating patterns, and compare
     scoring plans for fixed rubric composites. Ports the analyses from
     jaspMfrmr 0.2.0 to jamovi.
-License: MIT + file LICENSE
+License: file LICENSE
+SPDX-License-Identifier: MIT
+License_is_FOSS: yes
+License_restricts_use: no
 URL: https://github.com/Ryuya-dot-com/jamoviMfrmr
 Encoding: UTF-8
 Imports: jmvcore (>= 2.7.35), R6, ggplot2 (>= 3.5.2), htmltools, rlang,
